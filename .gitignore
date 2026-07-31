@@ -1,0 +1,8 @@
+venv/
+store/*
+!store/.gitkeep
+results_detailed.csv
+results_summary.csv
+results_chart.png
+.ipynb_checkpoints/
+__pycache__/

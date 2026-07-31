@@ -1,0 +1,2209 @@
+ 
+TS-DD-01 Issue 4 
+[Document No] Issue 1 
+Page 1 of 45 
+ 
+©2025 Rolls-Royce SMR Ltd 
+The information in this document is proprietary and confidential to Rolls-Royce SMR and is available to authorised 
+recipients only – copying and onward distribution is prohibited other than for the purpose for which it was made 
+available 
+. 
+ 
+Export Control Classification: Not Listed 
+Security Classification: Private - Commercially Sensitive 
+ 
+TS-DD-01 Issue 2 
+Page 1 of 45 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+ 
+ 
+ 
+ 
+ 
+ ©2025 Rolls-Royce SMR Ltd, all rights reserved – copying or distribution without permission is not permitted 
+Environment, Safety, Security 
+and Safeguards Case Version 
+3, Tier 1, 
+Chapter 12:  Radiation 
+Protection 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 2 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Record of Change 
+ 
+ 
+Date 
+Revision 
+Number 
+Status 
+Reason for Change 
+March 
+2023 
+1 
+Issue 
+First issue of E3S Case 
+February 
+2024 
+2 
+Issue 
+Incorporates information at Reference Design 7, aligned 
+to Design Reference Point 1, including: 
+• 
+Updated description of radiation protection 
+design features covering layout, waste 
+discharges, post-accident accessibility, 
+monitoring, shielding, and ventilation systems 
+• 
+Output of initial worker and public dose 
+assessments and comparison against numerical 
+targets 
+May 
+2024 
+3 
+Issue 
+Updated to correct revision history status at Issue 2 and 
+minor template/editorial updates for overall E3S Case 
+consistency  
+August 
+2025 
+4 
+Issue 
+Updated to correct revision history status at Issue 3, 
+including additional detail on shielding design basis and 
+assessments in Section 12.3.2, and minor 
+template/editorial updates for overall E3S Case 
+consistency  
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 3 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Executive Summary 
+Chapter 12 of the generic Environment, Safety, Security, and Safeguards (E3S) Case presents the 
+overarching summary and entry point to the design and safety information for the radiation 
+protection aspects of the Rolls-Royce Small Modular Reactor (RR SMR), to demonstrate that 
+exposures of ionising radiation can be reduced to As Low As Reasonably Practicable (ALARP) 
+throughout the lifecycle of the facility. Version 3 of the generic E3S Case is developed 
+corresponding to Design Reference Point 4 (DRP4). 
+Radiation protection policies and design guidance for the RR SMR are developed based on 
+Relevant Good Practice (RGP) and Operating Experience (OPEX). These are embedded into the 
+optioneering and design development processes to ensure appropriate design features are 
+incorporated into the design through the application of the hierarchy of controls to minimise 
+radiation doses to ALARP, and ensure the design facilitates compliance with the Ionising 
+Radiations Regulations 2017 (IRR17). These design features are described within this chapter and 
+provide confidence that the design development supports minimisation of exposures. 
+The demonstration that exposures can be reduced to ALARP is supported by the assessment of 
+dose to workers and the public, with comparison against Basic Safety Levels (BSLs) and Basic 
+Safety Objectives (BSOs). The exposure assessments undertaken provide confidence that the 
+design of the RR SMR can achieve the numerical targets defined for the RR SMR, and through 
+further design provisions and assessment can be demonstrated in all cases to reduce doses to 
+ALARP.  
+Further evidence is to be developed to underpin the chapter claims and to achieve the objective 
+of the generic E3S Case, primarily this is further iterations of the shielding and dose assessments 
+to inform the ongoing design and layout and increase the level of evidence to support the 
+conclusions that exposures can be reduced to ALARP. 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 4 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Contents 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page No 
+12.0 Introduction to Chapter 
+6 
+12.0.1 
+Introduction 
+6 
+12.0.2 
+Scope and Maturity 
+6 
+12.0.3 
+Claims, Arguments and Evidence Route Map 
+6 
+12.0.4 
+Applicable Regulations, Codes and Standards 
+8 
+12.1 
+Optimisation of Protection and Safety 
+9 
+12.1.1 
+Radiological Protection Policies 
+9 
+12.1.2 
+Policy Interfaces 
+11 
+12.1.3 
+ALARP and Best Available Techniques (BAT) 
+12 
+12.2 
+Sources of Radiation 
+14 
+12.2.1 
+Contained and Immobile Sources of Radioactive Material 
+14 
+12.2.2 
+Sources of Airborne Radioactive Material 
+15 
+12.3 
+Design Features for Radiation Protection 
+17 
+12.3.1 
+Facility and Equipment Design Features 
+17 
+12.3.2 
+Shielding 
+25 
+12.3.3 
+Ventilation 
+31 
+12.3.4 
+Monitoring of Individuals and Working Areas 
+32 
+12.4 
+Dose Constraints and Dose Assessment 
+33 
+12.4.1 
+Radiological Safety Criteria 
+33 
+12.4.2 
+Normal Operations Exposure Assessments 
+34 
+12.5 
+Radiation Protection Programme 
+37 
+12.6 Conclusions 
+38 
+12.6.1 
+Conclusions and Forward Look 
+38 
+12.6.2 
+Assumptions and Commitments on Future Dutyholder / Licensee / Permit Holder 39 
+12.7 
+References 
+40 
+12.8 
+Abbreviations 
+43 
+ 
+ 
+ 
+Tables 
+ 
+Table 12.1-1: Radiological Protection Policy Interactions 
+12 
+Table 12.3-1: Radiation Zoning Scheme 
+20 
+Table 12.3-2: Contamination Zoning Scheme 
+21 
+Table 12.4-1: Individual Dose Criteria for Normal Operations 
+33 
+Table 12.6-1: Assumptions and Commitments on Future Dutyholder/Licensee/Permit Holder 
+39 
+ 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 5 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+ 
+Figures 
+ 
+Figure 12.1-1: Radiological Protection Policy Interactions 
+11 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 6 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.0 Introduction to Chapter 
+12.0.1 Introduction  
+Chapter 12 of the Rolls-Royce Small Modular Reactor (RR SMR) generic Environment, Safety, Security 
+and Safeguards (E3S) Case presents the overarching summary and entry point to the design and 
+safety information for the radiation protection aspects of the RR SMR. 
+12.0.2 Scope and Maturity 
+The radiation protection information presented within this chapter covers the following aspects: 
+• 
+Design for full reactor life cycle from commissioning through to decommissioning. 
+• 
+Design for normal operations during all operational modes (modes 1 through to 6B) over 
+a full, 10-year operational cycle, allowing for the inclusion of all planned outage types, 
+inclusive of relevant Examination, Maintenance, Inspection, and Testing (EMIT) activities. 
+• 
+Demonstration that the design of Structures, Systems, and Components (SSCs), and with 
+consideration of infrastructure and layout, can enable a future licensee to deliver 
+compliance with Ionising Radiations Regulations 2017 (IRR17). 
+• 
+Exposures associated with post-accident accessibility. 
+• 
+Evaluation of exposures against numerical targets (Basic Safety Level (BSL) and Basic 
+Safety Objective (BSO)), using Operating Experience (OPEX) from comparable reactor 
+operations to support demonstration of As Low As Reasonably Practicable (ALARP) for 
+collective dose, maximum individual dose and individual averages for onsite workers and 
+members of the public, for the full lifecycle from commissioning to operation, refuelling, 
+and final decommissioning and disposal. 
+The following areas are excluded from the scope of this chapter: 
+• 
+Operating procedures, instructions, practices, and activities that are under the ownership 
+of the future dutyholder/licensee/permit holder. 
+• 
+Radiography practices associated with Heavy Pressure Vessels (HPV) & Mechanical, 
+Electrical and Plumbing (MEP) factories. 
+Version 3 of the generic E3S Case corresponds to Design Reference Point 4 (DRP4). Given the 
+iterative nature of the design and supporting assessment, the dose and shielding assessments 
+referenced within this revision of the report reflect the layout and design leading up to DRP4. These 
+assessments have been used as inputs to inform the DRP4 design and ensure appropriate radiation 
+protection design features are incorporated.  
+12.0.3 Claims, Arguments and Evidence Route Map 
+The E3S Case employs a Claims, Arguments, Evidence (CAE) framework to provide a structured 
+demonstration that the RR SMR achieves the E3S fundamental objective ‘to protect people and the 
+environment from harm’ through compliance with the E3S design principles, as described in E3S 
+Case Tier 1, Chapter 1: Introduction [1]. The CAE framework is presented in the E3S Case Route Map 
+[2].  
+This chapter provides a proportionate summary of the arguments and evidence from lower tier 
+information to underpin the claims. It draws upon information in Tier 2 and Tier 3 documentation as 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 7 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+presented in the E3S Case Route Map [2], including (but not limited to) system requirements 
+specifications, system/safety measure design descriptions, layout summary reports, design decision 
+records, and verification strategies.  Given the evolving nature of the generic E3S Case alongside 
+the maturing design, some of the underpinning arguments and evidence remain under development. 
+The conclusions of the chapter therefore provide an evaluation of how the arguments and evidence 
+presented, and their trajectory, provide confidence in the case achieving its objective at this stage.  
+The claims decomposition for chapter 12 is developed from the chapter 3 claim that ‘exposures of 
+ionising radiation are reduced to ALARP throughout the lifecycle of the facility’, which is further 
+decomposed into sub-claims described below. 
+[Sub-Claim 12.1] The radioactive source term is minimised to ALARP. 
+Sub-Claim 12.1 builds confidence that the radioactive source term is minimised to ALARP. The 
+radioactive source term is the principal source of radiological dose to workers, both during normal 
+operation and maintenance, therefore, the first-sub claim provides assurance the source term is 
+minimised to ALARP. Section 12.1 of  this chapter provides evidence that organisation policies are in 
+place to control the source term based on RGP and OPEX, Section 12.2 defines the source term for 
+the RR SMR. 
+[Sub-Claim 12.2] During normal operation exposures of workers and other workers are below the 
+statutory limits and demonstrably ALARP. 
+Sub-Claim 12.2 provides assurance that the RR SMR is designed to limit exposure for workers during 
+normal operation to ALARP and within statutory limits. This claim is justified through evidence of the 
+design and operational provisions in place that minimise exposure during normal operation, and 
+through assessment evidence demonstrating doses are within limits based on those provisions. 
+Section 12.3 describes the design features for radiation protection including shielding, radiation 
+zones, layout, radioactive wate systems, and radiation monitoring systems. Section 12.4 reports on 
+the dose rate assessment to demonstrate the design provisions successfully meet the dose criteria 
+for the RR SMR.  
+[Sub-Claim 12.3] During normal operation exposures of the public are below the statutory limits and 
+demonstrably ALARP.  
+Sub-Claim 12.3 provides assurance that the RR SMR is designed to limit exposure for the public 
+during normal operation to ALARP and within statutory limits and is demonstrated through the 
+design provision and dose assessment described in Sections 12.3 and 12.4 respectively. 
+[Sub-Claim 12.4] Post-accident exposures of workers are below the statutory limits and demonstrably 
+ALARP.  
+Sub-Claim 12.4 builds confidence the RR SMR is designed to facilitate post-accident accessibility for 
+workers on RR SMR, while maintaining exposures below the statutory limits and demonstrably 
+ALARP. This claim is justified through the arguments and evidence presented in Section 12.3.1.7. 
+In addition to the interfaces described above, aspects of the CAE for Chapter 12 are further 
+evidenced across other E3S Case chapters, including:  
+• 
+Claims on doses due to fault sequences (except for criticality associated with new fuel 
+and spent fuel outside of the reactor) are covered in E3S Case Tier 1, Chapter 15: Safety 
+Analysis [3]. 
+• 
+Claims on the derivation and justification of the primary normal operations source term, 
+are covered in E3S Case Tier 1, Chapter 20: Chemistry [4] (downstream source terms such 
+as radioactive waste system, decommissioning and activated structures source terms will 
+be developed in conjunction with E3S Case Tier 1, Chapters 11, 12, 20 and 21). 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 8 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+• 
+Claims on out of core criticality are covered E3S Case Tier 1, Chapter 9A: Auxiliary Systems 
+[5]. 
+12.0.4 Applicable Regulations, Codes and Standards 
+The primary United Kingdom (UK) legislation adopted in the design of the RR SMR is IRR17 [6] and 
+the associated Approved Code Of Practice and guidance (ACOP) [7], which set out the minimum 
+legal duties for work with ionising radiation and forms a framework that, if followed, ensures that 
+exposure to ionising radiation arising from work activities is reduced to ALARP and does not exceed 
+the dose limits specified within the regulation.  
+Other UK legislation adopted for the design of RR SMR includes: 
+• 
+The Environmental Permitting (England and Wales) Regulations 2016 (EPR16) [8]. 
+• 
+The Health and Safety at Work Act etc. 1974 [9]. 
+• 
+The Management of Health and Safety at Work Regulations 1999 [10] – this legislation 
+forms the basis for the requirement to perform, record and maintain risk assessments, 
+which are a key component of the requirements coming out of IRR17. 
+• 
+Nuclear Installations Act 1965 (NIA) [11] – this legislation sets out the conditions under 
+which a nuclear power plant, such as the RR SMR, is installed and operated, and allow the 
+Office for Nuclear Regulation (ONR) to attach to the required site license such Licence 
+Conditions (LCs) as may appear necessary or desirable in the interests of safety. 
+• 
+The Radiation (Emergency Preparedness and Public Information) Regulations 2019 
+(REPPIR) [12] – this legislation sets out the requirements for planning for and managing 
+the consequences of radiation emergencies arising from work with ionising radiation, 
+supported by an accompanying ACOP [13]. 
+International standards and guidance adopted for the RR SMR include the International Atomic 
+Energy Agency (IAEA) Standards and International Commission on Radiological Protection (ICRP) 
+publications, noting IRR17 is derived from the ICRP recommendations and incorporates updates from 
+the Basic Safety and Standards Directive (BSSD) [14], issued by the European Atomic Energy 
+Community (Euratom). United States (US) codes and standards considered include US Nuclear 
+Regulatory Commission (NRC) 10 CFR Part 20 and associated regulatory guides. 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 9 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.1 Optimisation of Protection and Safety 
+12.1.1 Radiological Protection Policies 
+The RR SMR provides adequate protection against exposure to radiation and radioactive substances. 
+The RR SMR strategy to ensure protection against exposure to radiation and radioactive substances 
+and compliance with E3S design principles [15] is set out in a series of radiation protection policy 
+documents that are referred to throughout this chapter, including:  
+• 
+Dose management policy [16], which provides the general dose management principles, 
+relevant legislation and good practice, plant zoning, technical issues and key policy and 
+design interfaces for the RR SMR. It sets out the holistic approach to dose reduction for 
+the RR SMR during critical operation, refuelling outages and EMIT activities whilst the 
+plant is shutdown. 
+• 
+Radioactive source term policy [17], which defines a structured approach to minimising 
+the source term. 
+• 
+Radiation shielding policy [18], which covers the general shielding principles, the 
+shielding design process, radiation safety criteria, technical issues, design interfaces and 
+analysis tools/methods. 
+These radiation protection policies are used to communicate the legislative requirements that must 
+be applied to the RR SMR design, as outlined in Section 12.0.4. The key element of the radiation 
+protection policies is the hierarchy of controls [6], where the means to minimise the exposure to 
+radioactive material follows the ICRP justification, optimisation, and dose limitation model.  
+There is no single control, approach or solution that can be applied across the entire RR SMR design. 
+Therefore, each radiation protection policy has adapted the hierarchy of controls to suit its need 
+and in each case directs the design engineer to use the most effective method of reducing exposures 
+first. 
+The dose management policy focuses on reducing the source of radiation, increasing the distance 
+between operators and the radiation source, decreasing the exposure time, and shielding the 
+radiation source. It highlights key considerations that design engineers must embed into the design 
+include regulatory requirements, dose targets for normal operations, dose targets under fault 
+conditions, radiological designation of areas, minimisation of doses during maintenance, dose 
+management during defuel and refuel, airborne contamination and decommissioning. The 
+implementation of this is described further in Section 12.3 and 12.4 of this chapter. 
+The primary objective of the hierarchy of controls used in the source term policy is to minimise 
+radioactive sources, it does so by focusing on each of the following topic areas: elimination, 
+prohibition and substitution, localisation and minimisation, immobilisation, and mitigation. It expands 
+each of the areas in detail, informing the design engineers how key considerations can be applied 
+using design measures. The implementation of this is described further in Section 12.3 of this chapter. 
+The radiation shielding policy that is adopted throughout the design stage of the RR SMR provides 
+guidance to shielding analysts/designers throughout the major design phases. The application of 
+appropriate shielding throughout the reactor lifecycle enables the hierarchy of controls principles 
+to be optimised for reducing radiation exposures. It details the use of primary shielding, secondary 
+shielding, SSC shielding, radioactive material transport container shielding and refuelling process 
+shielding. The implementation of this is described further in Section 12.3.2 of this chapter. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 10 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+The practical implementation of the hierarchy of controls, throughout the radiation protection 
+policy documents, ensures that any potential received doses are ALARP. This requires that the 
+design functions understand the policy requirements and appropriately apply them to the RR SMR 
+design. This reduces the radiation exposures throughout the reactor life cycle being considered, 
+i.e., design, commissioning, operation (including EMIT), decommissioning, and disposal.   
+In addition to the radiation protection policies outlined above, a more detailed set of design 
+guidelines [19] provide additional guidance on the practical application of radiation protection 
+principles to the designers to ensure that good practice in radiation protection is captured and 
+applied during the design of the RR SMR in line with the requirements of IRR17, covering (but not 
+limited to):  
+• 
+Water chemistry and material selection optimisation to reduce the source term. 
+• 
+Shielding design, such as: 
+o Design of penetrations through shielded structures (pipework, Heating, Ventilation, 
+and Air Conditioning (HVAC) ducts, etc.) to reduce shine or scatter. 
+o Use of labyrinths in rooms containing very active sources where personnel access is 
+required in preference to a heavy, shielded door where reasonably practicable. 
+• 
+Containment and segregation of radioactive material, such as: 
+o Features to ensure containment of radioactive contamination as close to source as 
+possible. 
+o Segregation of active systems from non-active systems, and high dose systems from 
+low dose systems. 
+o Segregation of pipework used to transfer high dose effluents and waste that may 
+result in regular transient high dose rates. 
+• 
+Radiation and contamination zoning schemes to support design and layout, including 
+room placement and ventilation configuration (airflow cascades in controlled areas from 
+areas of lower contamination to those of higher contamination). 
+• 
+Design of SSCs to facilitate decontamination and flushing to reduce maintenance doses, 
+and isolation to reduce the risk of spread of contamination. 
+• 
+Design of HVAC systems to consider airflows, adequate air changes, and risks of iodine 
+and degassing phenomena. 
+• 
+Equipment and pipework design to minimise deposition of activity, through use of 
+gradients and elimination of dead legs. 
+• 
+Building and room layout to ensure personnel are kept away from radiation sources 
+unless required and reduce the time spent near them to a minimum, and provision of 
+locations within the building layout for Personal Protective Equipment (PPE), Respiratory 
+Protective Equipment (RPE), a radioactive source store, a health physics counting 
+laboratory, a Radiation Protection Control Centre (RPCC), storge for health physics 
+equipment including portable instrumentation, and dosimetry services. 
+• 
+Control of access and egress to radiation-controlled areas, contamination-controlled 
+areas, and high dose rate areas. 
+• 
+Provision of installed monitoring equipment for radiation protection, as well as portable 
+instrumentation. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 11 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+• 
+Enabling innovative and emerging technologies that can be of benefit to radiation 
+protection, such as remote monitoring and communications or robotics and drones. 
+These guidelines and policies inform design development through design optioneering (see Section 
+12.1.3) with their implementation described further in Section 12.3 of this chapter. A general set of 
+radiation protection design requirements are also established in the RR SMR requirements 
+management system as non-functional system requirements, which are applied to SSCs in 
+accordance with the processes described in E3S Case Tier 1, Chapter 3: E3S Objectives & Design 
+Rules, Reference [15].  
+The Mechanical Radiation Protection - Design Principles Guidelines [20] supplement the radiation 
+protection design guidelines and provide designers with detailed guidance in how to implement a 
+selection of mechanical radiation protection features, such as joggle boxes and shield doors. 
+The Radioactive Waste and Decommissioning Policy [21] also provides design guidance and 
+principles pertinent to dose management aspects of ‘design for decommissioning’, described further 
+in E3S Case Tier 1, Chapter 21: Decommissioning and End of Life Aspects [22]. 
+12.1.2 Policy Interfaces 
+By their nature and content, the dose management, radioactive source term, and radiation shielding 
+policies are complementary. The three radiation protection policies create a framework to reduce 
+normal operation radiation doses to employees and the other persons to below legal limits, and to 
+levels which are demonstrated to be ALARP. Radiation doses to components and equipment are also 
+minimised so that safe operation can be demonstrated to the end of their respective design lifetimes. 
+The interactions between the radiation protection policies are illustrated in Figure 12.1-1 and Table 
+12.1-1. 
+ 
+Figure 12.1-1: Radiological Protection Policy Interactions 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 12 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Table 12.1-1: Radiological Protection Policy Interactions 
+12.1.3 ALARP and Best Available Techniques (BAT) 
+As the RR SMR design is finalised, the principles of ALARP and BAT are embedded into design 
+decisions through the conduct design optioneering process [23] and associated design decision 
+record template [24] that records the arguments and evidence in support of decisions reducing risk 
+to ALARP and the use of BAT. The overall ALARP process includes input from and consultation with 
+radiation protection subject matter experts.  
+The information recorded as part of the optioneering process includes a comprehensive review of 
+RGP and OPEX to support identification of options, and evaluation of options and their impact on 
+Interaction 
+ID 
+Description 
+A1 
+Definition of the codes and methods for predicting dose rates for use in dose 
+assessments. 
+A2 
+Defines the dose, dose rate and flux leakage targets for the radiation shield 
+design.  
+A3 
+Outlines the ALARP principle and its applicability to dose reduction and the 
+necessity to demonstrate and ALARP shield design.  
+B1 
+Defines the national and international dose limits applicable to the dose 
+management and ALARP (shield) design.  
+B2 
+Defines the requirement for radiation shielding to protect employees, other 
+persons, and plant components/equipment.  
+B3 
+Defines the dose, and dose rate targets for the radiation shield design 
+C1 
+Identifies the key drivers for Radioactive Source Term Reduction 
+C2 
+Defines the Hierarchy of Controls for Source (and dose) reduction.  
+C3 
+Identifies the key considerations for reducing the activation products of 
+dissolved and suspended impurities, including corrosion products, and 
+activation products of chemical additives to the coolant.  
+C4 
+Provides a comprehensive review of the design options, techniques, and 
+philosophies for primary coolant source term minimisation.  
+C5 
+Provides both requirements and recommendations to support decision making 
+related to project engineering and safety.  
+D1 
+Outlines the ALARP principle and its applicability to dose, and by extension, 
+radioactive source term reduction.  
+E1 
+Definition of primary coolant-based radiation sources that need to be 
+considered from a radiation shielding perspective.  
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 13 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+E3S. Embedded within this evaluation is the consideration of the radiation protection impacts, with 
+options evaluated against the guidance provided in the radiological protection policies and 
+guidelines (described in Section 12.1.1). 
+Key to the ALARP demonstration for radiation protection is the application of the hierarchy of 
+control (as defined in IRR17), which is implemented when evaluating the benefits and detriments of 
+each design option, to ensure passive engineered safety features are prioritised rather than active 
+systems or operator action.  
+The focus is to not concentrate solely on the potential dose rates but on the potential dose uptake 
+of individuals carrying out routine and non-routine operations. The layout and access requirements 
+ultimately determine the eventual optimisation of doses and demonstrate ALARP. 
+Options are also compared against numerical dose targets, or where there is insufficient quantitative 
+information available early in the design process, a qualitative judgement may be made (such as 
+comparison with RGP). A balance may be needed to minimise both collective dose and individual 
+dose, with priority given to reducing individual dose to ALARP. 
+This information is used to support a decision analysis, undertaken as part of a multi-disciplinary 
+review including E3S and the Radiation Protection Technical Lead and/or the Radiation Protection 
+Adviser acting as key stakeholders, resulting in down selection of design solutions. 
+Hazard Identification (HAZID) and Hazard and Operability (HAZOP) studies are also being undertaken 
+as the design of SSCs mature [25], which include consideration of radiation protection to ensure 
+aspects of IRR17 are addressed at the earliest possible stage. The proformas used to capture HAZID 
+and HAZOP studies discussions include relevant sections around radiation and contamination.   
+The holistic ALARP case is presented in E3S Case Tier 1, Chapter 24: ALARP Summary [26]. The 
+ALARP case for radiation protection to reduce exposures to radiation fields and radioactive material 
+is presented in the ALARP topic report for radiation protection [27]. The outputs of the application 
+of ALARP processes for radiation protection is presented in Sections 12.3 and 12.4.   
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 14 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.2 
+Sources of Radiation 
+12.2.1 Contained and Immobile Sources of Radioactive Material 
+For critical operation, the primary sources of radiation are the reactor core, primary loops and 
+interfacing primary components such as the steam generators. The size of the source is governed 
+by the required reactor power level.  
+The penetrating primary sources consist of gamma and neutron radiations. Gamma radiation is 
+created from a variety of mechanisms, either directly from the fission process or through secondary 
+mechanisms such as activation of the primary coolant, or through neutron capture and scatter 
+processes. Neutron radiation is primarily generated by the fission process and leakage from the 
+core. However, secondary neutron sources can be created through high-energy gamma interaction 
+with structural materials.  
+For the RR SMR, the radioactive sources (at power) comprise constituents from the following eight 
+principal production routes: 
+1. Reactor fuel, including original fuel material, fission products and higher actinides formed 
+by neutron capture and decay. 
+2. Neutron and gamma leakage from the fission process in the core. 
+3. Activation products of the reactor coolant (water) and dissolved gases. 
+4. Activation products of dissolved and suspended impurities, including corrosion and wear 
+products. 
+5. Activation products of chemical additives to the coolant. 
+6. Activation products of structural and shielding materials. 
+7. Fission of ‘tramp’ uranium present in fuel cladding and structural steels and Nickel-based 
+alloys. 
+8. Activation products of the atmosphere inside containment in high flux regions. 
+Neutron and gamma leakage from the fission process in the core (item 2) will only be a concern 
+during critical operation and will be mitigated by the presence of the primary and secondary 
+shielding within primary containment. The RR SMR design criteria limit neutron leakage to less than 
+1.0E+05 n/cm2/s [18].  
+Many of these sources (primarily items 3, 4, 5, 7, and 8) will be of concern during critical operations 
+but will then be processed by various plant systems that remove impurities from the primary circuit 
+water or from the atmosphere, where they will become part of the source terms associated with the 
+auxiliary, radwaste, or HVAC systems, or will be part of the routine discharges from the plant. They 
+will also form a source term that will be of concern during outage activities when personnel enter 
+primary containment, or when systems are broken into as part of EMIT, where they can form a source 
+of radioactive contamination. 
+The reactor fuel (item 1) will remain a source of radiation for significant timescales after removal from 
+the reactor, and dose to operators associated with the refuelling process during outages (including 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 15 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+cask export operations, which will likely occur during critical operation) will be a major source of 
+dose on the plant. 
+Activation products associated with structural or shielding materials (item 6) will pose a hazard 
+during outage activities, particularly to personnel performing EMIT activities on metallic 
+components close to the reactor core. They will also present a significant source term when the 
+plant is decommissioned. E3S Case Tier 1, Chapter 21: Decommissioning and End of Life Aspects [22], 
+discusses the potential impacts that source terms may have on the decommissioning schedule, with 
+regards to prompt or deferred decommissioning. 
+The RR SMR source terms are being developed in accordance with the source term policy [17] to 
+minimise radioactivity. Arguments and evidence to demonstrate the minimisation of source term 
+(including chemistry choices, material choices, cobalt inventory, etc.) has been reduced to ALARP  
+are presented in E3S Case Tier 1, Chapter 25: Minimising Radioactivity Generation [28] and E3S Case 
+Tier 1, Chapter 20: Chemistry [4]. The Radiation Protection Minimisation of Radioactivity Topic 
+Report [29] then discusses the radiological impact to operator doses, with regards to the chemistry 
+control, material selection and neutron shielding. 
+12.2.2 Sources of Airborne Radioactive Material 
+Airborne contamination can arise from a variety of sources in the RR SMR, including radioactive 
+noble gases, aerosols and particulate fission products and actinides. The following non-exhaustive 
+list of exposure pathways provides some examples that will be considered for the design: 
+• 
+Release outside of primary containment from primary to secondary circuit leak (via steam 
+generators) 
+• 
+Release from removal of Reactor Pressure Vessel (RPV) head during the refuelling 
+process. 
+• 
+An undetected primary circuit leak. 
+• 
+Activation of air via neutron activation near to the reactor vessel during power operation 
+(argon-41 production pathway). 
+• 
+Evaporation from the refuelling/spent fuel pools. 
+• 
+Maintenance operations (including outage). 
+• 
+Decommissioning operations. 
+The RR SMR design philosophy is to minimise dose from airborne activity to negligible levels, such 
+that airborne contamination does not constitute a primary dose exposure pathway during normal 
+power and shut down operations.  
+During EMIT activities, there will be areas where an elevated risk of radioactive airborne activity 
+could be present. Mitigations to restrict any exposures have been incorporated within the design in 
+line with the radiation protection design guidelines [19] for the RR SMR and the associated radiation 
+protection policies that are described in Section 12.1.2. 
+During the outage periods of the RR SMR, there will be a potential risk of airborne contamination, 
+due to the combination of significant work activities, additional staffing from external sources who 
+are less familiar with the plant, and access to areas that would usually have little to no occupancy. 
+As with routine maintenance the application of the radiation protection policies and design 
+guidelines will be used to mitigate any potential release and spread of contamination caused by 
+these activities.  
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 16 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+The RR SMR design philosophy also ensures that the RR SMR is designed for decommissioning. This 
+will enable any dose uptake caused by airborne contamination from the eventual post operation 
+clean out and dismantling to be optimised to be ALARP. As the decommissioning strategies and plans 
+are developed further, key OPEX will be gathered from ongoing decommissioning projects and 
+operational Pressurised Water Reactors (PWRs), with the intention that any historic reactor design 
+shortfalls are avoided in the RR SMR.  
+  
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 17 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.3 Design Features for Radiation Protection 
+12.3.1 Facility and Equipment Design Features 
+12.3.1.1 
+Design Optioneering 
+The design optioneering process [23] and the design decision record [24] described in Section 12.1.3  
+is fundamental in formally documenting the ALARP argument associated with any high-level 
+decisions made. This is a key reference point that is utilised for gathering evidence that optimisation 
+and dose limitations have been incorporated within the decision process. Radiation protection 
+design guidance [19] is utilised to support the decision-making process.  
+Design decisions relevant to radiological protection are summarised within the various systems 
+engineering chapters of the E3S Case (chapters 4 to 11). The subsequent sections provide a summary 
+of design decisions and development of SSCs pertinent to ensuring exposures are reduced to 
+ALARP, with further detail provided in the radiation protection ALARP topic report [27]. 
+12.3.1.2 Hierarchy of Controls 
+As defined in Regulation 9(2) of IRR17 and encapsulated in the ONR Safety Assessment Principles 
+(SAPs), a hierarchy of controls must be adopted for controlling radiological hazard and mitigating 
+against residual risks. The controls that need to be considered are: 
+• 
+Engineered controls and design features. 
+• 
+Safety features and warning devices. 
+• 
+A graded area classification system based on existing or potential levels of hazard. 
+• 
+Safety documentation. 
+• 
+Local Rules and administrative controls. 
+• 
+Radiological measurements. 
+• 
+Appointment of experts. 
+• 
+Training and supervision of personnel. 
+• 
+PPE. 
+Within the above hierarchy there is further nuance to consider at the top end of engineered controls 
+and design features, which are the primary items considered at the design stage. At the very top of 
+this hierarchy sit passive, engineered features such as shield walls that perform their function simply 
+by being present. Below that are active systems such as interlocks that require an activity, either 
+automatic or performed by an operator, to perform their safety function. 
+Implementation of this hierarchy is a key requirement in ensuring that an ALARP solution is arrived 
+at, and this consideration of ALARP and the hierarchy of controls is embedded into the RR SMR 
+conduct design optioneering process [23] and engineer safe, secure, safeguarded and 
+environmentally sound products [25], as described in Section 12.1.3. 
+As part of the RR SMR design optioneering process, a structured approach and guidance is also 
+provided to designers to minimise the source term [17], which is achieved through adoption of the 
+following hierarchy of controls: 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 18 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+• 
+Elimination: systems, components and materials intended to deliver an identified 
+requirement or function should be assessed for their potential impact on source term, 
+with a goal to eliminate design features, components or practices that could contribute 
+to the source term. 
+• 
+Prohibition & substitution: where elimination of components or design features is not 
+possible and they are necessary to fulfil design requirements, then their design should 
+be such that materials known to have a highly deleterious impact on the source term are 
+avoided and are substituted for other materials with a reduced impact on source term. 
+For example, hard facings are known to release particulate material that can become 
+activated, dependent upon the material used. 
+• 
+Minimisation & localisation: if components, design features or materials known to 
+contribute to the source term must be used in the reactor as they are the only means of 
+delivering a function, then the design should be such that their use is minimised. In this 
+context, minimisation refers to parameters such as number of components, material mass 
+and wetted surface area. Each specific application should be assessed on its own merits 
+to ensure that effective minimisation has been achieved. Minimisation also applies directly 
+to materials inadvertently added to the reactor such as impurities in structural materials, 
+chemical additives and other water treatment media. Specifications should be formulated 
+such that impurities that contribute to the radioactive source term are minimised. 
+Localisation encompasses assessment of each specific location in the context of the 
+reactor source term. For example, materials located in the reactor core will have a high 
+residence time in the neutron flux and even small masses of certain materials could result 
+in high activities. 
+• 
+Immobilisation: material will only contribute to the radioactive source term if it interacts 
+with the neutron flux in the reactor core. Therefore, even highly detrimental materials 
+can be prevented from contributing to the source term if they are immobilised in systems 
+and components away from the reactor core and RPV. Immobilisation can be achieved by 
+numerous means such as optimisation of chemistry to minimise corrosion and/or solubility 
+or encapsulation (for example, through use of coatings) to avoid contact with Reactor 
+Coolant System (RCS) coolant. 
+• 
+Mitigation: generally the least effective of the controls described, nonetheless, it should 
+still be applied with the same rigour as the other controls and in some cases is the only 
+control that can be realistically applied. Mitigation is defined as lessening the impact of 
+radioactive source term once it is generated. This lessening of impact can be achieved 
+by removing source term material from the RCS (e.g., through filters, ion exchange resins, 
+etc.) or use of methods that prevent accumulation in undesirable locations. 
+12.3.1.3 Radiation and Contamination Zoning 
+The designation of classified areas is a requirement of UK law. IRR17 defines a ‘Controlled Area’ as: 
+“Every employer must designate as a controlled area any area under its control which has been 
+identified by an assessment made by that employer (whether pursuant to regulation 8 or otherwise) 
+as an area in which —  
+1. it is necessary for any person who enters or works in the area to follow special procedures 
+designed to restrict significant exposure to ionising radiation in that area or prevent or limit 
+the probability and magnitude of radiation accidents or their effects; or  
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 19 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+2. any person working in the area is likely to receive an effective dose greater than 6.0 mSv a 
+year or an equivalent dose greater than 15.0 mSv a year for the lens of the eye or greater than 
+150.0 mSv a year for the skin or the extremities.” 
+In addition, IRR17 states: 
+“An employer must not intentionally create in any area conditions which would require that area to 
+be designated as a controlled area unless that area is for the time being under the control of that 
+employer.” 
+Similarly, IRR17 defines a ‘Supervised Area’ as: 
+“An employer must designate as a supervised area any area under its control, not being an area 
+designated as a controlled area—  
+1. where it is necessary to keep the conditions of the area under review to determine whether 
+the area should be designated as a controlled area; or  
+2. in which any person is likely to receive an effective dose greater than 1.0 mSv a year or an 
+equivalent dose greater than 5.0 mSv a year for the lens of the eye or greater than 50.0 mSv 
+a year for the skin or the extremities.” 
+The ultimate objective of radiological zoning is to minimise dose exposure to workers by controlling 
+access to areas of the plant with elevated dose rates and potential radioactive contamination. The 
+future licensee is expected to implement their own operational radiological zoning scheme.  
+During the design stage, RR SMR have implemented radiological zoning schemes that align with 
+existing operational power stations, to ensure a successful future operational integration can be 
+achieved. These are used to inform the design development, including access control, radiation 
+shielding thicknesses, contamination control features, ventilation requirements, access and egress 
+arrangements, and layout decisions summarised throughout Section 12.3. The aim is to reduce the 
+number of designated radiation and contamination zones through the design of the RR SMR in line 
+with reducing doses to ALARP. 
+Specific contamination control features are outlined in the Radiation Protection Design Guidelines 
+for the RR SMR, [19], these guidelines include requirements that the design complies with, this 
+includes  that where contamination may be present, this contamination must be confined as close to 
+the source as possible to mitigate the spread of contamination, with surfaces in these areas being 
+designed to allow efficient decontamination to be undertaken, incorporating material selection for 
+these surfaces, where practicable restricting porous materials from these areas. 
+The basis of operational zoning due to external dose rates is shown in Table 12.3-1. The basis of 
+radiological zoning for internal exposure is shown in Table 12.3-2. In line with IRR17, the area 
+designations for both radiation and contamination are identified as un-designated areas, supervised 
+areas, and controlled areas.  
+Further to this, controlled areas are sub-divided in a simple manner. For radiation zoning these are 
+R0, R1, R2, R3, R4 and R5, with the higher number associated with the higher dose rates. These zones 
+are based on ambient dose rate ranges and have been colour coded to aid in visually representing 
+these zones on the plant. For contamination zoning these are C0, C1, C2, C3 and C4, with the 
+increasing contamination hazard being associated with the higher number. This contamination 
+zoning scheme is based on existing UK practice from operational plants, with values that support 
+achieving the limits set out for C1 to C4 areas [30]; further justification is provided in the dose 
+management policy [16]. 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 20 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Table 12.3-1: Radiation Zoning Scheme  
+Designation 
+Zone 
+Radiation 
+Classification 
+Dose Rate 
+Range  
+Comments 
+Un-
+designated 
+Area 
+White 
+R0 
+<0.5 µSv h-1 
+Doses in the undesignated area must be 
+less than 1 mSv per annum.  
+Supervised 
+Area 
+Green 
+R1 
+<7.5 µSv h-1 
+As well as doses remaining below 1 mSv 
+per annum. Supervised areas are 
+designated where radiological 
+conditions remain under constant 
+review. High occupancy areas must 
+comply with the <0.5 µSv h-1 dose rate 
+limit to restrict doses below 1 mSv. 
+Controlled 
+Area 
+Yellow 
+R2 
+7.5 µSv h-1 to 
+25 µSv h-1 
+Working time should be limited to 
+ALARP, with typical dose rates in 
+routinely accessed areas being lower 
+than the 7.5 µSv h-1 lower limit. 
+Orange 
+R3 
+25 µSv h-1 to 
+100 µSv h-1 
+The working time in this zone is limited 
+to that which is strictly necessary, these 
+areas should not be routinely entered. 
+Red 
+R4 
+100 µSv h-1 to 
+500 µSv h-1 
+The access is restricted with 
+authorisation procedure being 
+regulated. Doors must be single locked. 
+These areas must not be routinely 
+entered.  
+Black 
+R5 
+>500 µSv h-1 
+Access is prevented by a physical 
+barrier. The doors are double locked. 
+The access procedure is strictly 
+regulated. An individually named 
+authorisation is compulsory for 
+entering these zones. These areas must 
+not be routinely entered. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 21 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Table 12.3-2: Contamination Zoning Scheme 
+12.3.1.4 Layout Design 
+The layout of Reactor Island is being iteratively designed in accordance with radiation protection 
+guidance [19] and zoning guidance in Section 12.3.1.3. At DRP4 key aspects of the layout related to 
+radiation protection include:  
+• 
+Radiation shielding solutions by means of a combination of civil structures and, where 
+appropriate, Modular Kit of Parts (MKoP) barriers, which support the reduction of 
+individual and collective dose below numerical targets (see Section 12.4). 
+• 
+Where adequate permanent shielding cannot be provided by the layout design, 
+requirements are placed on SSCs for additional local shielding to be incorporated within 
+their design. 
+• 
+Where possible the layout has optimised shielding requirements with structural, 
+segregation, and hazard protection requirements, including: 
+o The hazard shield walls are conservatively designed to structural and hazard 
+protection requirements such that it will also provide the necessary shielding to 
+reduce doses, to be confirmed through dose assessment. 
+o  ‘Active’ systems are located within structures that will minimise doses to ALARP. 
+Area 
+Designation 
+Criteria 
+Notes 
+Undesignated 
+Area: C0 
+An area not designated under IRR17 
+Radioactive content of any item shall 
+meet the requirements of EPR16 
+Supervised 
+Area: C1 
+An area where conditions shall be 
+kept under regular review 
+Less than C2 limits 
+Controlled 
+Area 
+Radionuclide 
+Radioactivity Lower Limit 
+Contamination 
+Controlled 
+Area: C2 
+Alpha emitters 
+0.4 Bq/cm2 
+Radionuclides not otherwise 
+specified (including Tritium) 
+4 Bq/cm2 
+Contamination 
+Controlled 
+Area: C3 
+Where alpha emitting radionuclides 
+may be disregarded 
+Alpha limit  
+Not applicable 
+(n/a) 
+Beta limit  
+10 Bq/m3 
+Where alpha and beta emitting 
+radionuclides are present 
+Alpha limit  
+0.01 Bq/m3 
+Beta limit 
+2 Bq/m3 
+Where tritium is present, and alpha 
+and (other) beta emitting 
+radionuclides may be disregarded 
+Alpha limit  
+n/a 
+Beta limit  
+1.0E+4 Bq/m3 
+Contamination 
+Controlled 
+Area: C4 
+As per C3 
+>100× lower C3 level 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 22 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+• 
+A West-East division of Reactor Island, centred around containment, has been produced 
+to group areas containing active systems to the West, with the East side of Reactor Island 
+considered the “clean” side. The main control room (MCR), which is continuously 
+occupied, is located as far to the East side as possible whilst remaining within the hazard 
+shield. 
+• 
+A Reactor Island support building includes the primary health physics area, laboratory, 
+radioactive source store and storage areas, with allocated space for a dedicated RPCC 
+that is outside the radiation-controlled area [31]. 
+At DRP4, dose assessments are underway to support the demonstration of ALARP. However, given 
+the layout is being designed in accordance with radiation protection RGP and guidance, the risks to 
+the layout design are considered low. ALARP assessment reports are being produced as the 
+supporting evidence to demonstrated how the layout design reduces doses to ALARP. The findings 
+of the layout ALARP assessments will be summarised in Version 4 of the E3S Case. 
+12.3.1.5 Minimisation of Radioactive Waste Discharges 
+12.3.1.5.1 
+Overview 
+The following sub-sections focus on the design features for the radioactive waste systems 
+implemented to reduce radioactive discharges, whilst meeting the requirements of IRR17 in 
+minimising worker dose and risk to ALARP whilst demonstrating BAT. In general, these systems are 
+designed in accordance with the radiation protection design guidelines [19] and policies described 
+in Section 12.1.1. 
+Full details of these systems are described in E3S Case Tier 1, Chapter 11: Management of Radioactive 
+Waste [32], and quantification of the radiological discharges is presented in E3S Case Tier 1, Chapter 
+29: Quantification of Radioactive Effluent Discharges and Proposed Limits [33], with the impacts 
+discussed in E3S Case Tier 1, Chapter 30: Prospective Radiological Assessment [34]. 
+12.3.1.5.2 
+Aqueous Discharges 
+Liquid effluents may originate from the Chemical and Volume Control System (CVCS) [KB] and 
+various drainage systems through the plant. These effluents are processed for recycle or discharge 
+via the Liquid Radioactive Effluent Processing System [KNF].  
+The Liquid Radioactive Effluent Processing System [KNF] is designed to treat active liquid effluent 
+to prioritise recycle over discharge. This includes abatement through backwashable pre-filters and 
+Reverse Osmosis (RO) process using membrane separation to separate a purified permeate from a 
+concentrated permeate, and connections to sampling systems. The Liquid Radioactive Effluent 
+Processing System [KNF] also includes a waste evaporator performing further volume reduction and 
+providing flexibility for treatment of highly contaminated drains e.g. bypass of the RO system for 
+high solute contamination in chemical drains. 
+The RR SMR has been designed to minimise tritium production in the coolant. However, tritium still 
+represents a limiting factor for recycling of treated aqueous effluent as there are currently no 
+cost-effective filtration techniques for removing tritium from large volumes of aqueous effluent. The 
+concentration of tritium in the primary coolant is considered to reach steady state during the routine 
+power operation. However, tritium may accumulate in the primary coolant due to releases from the 
+fuel in the event of fuel pin failures. Such accumulation can be managed through the routine make 
+up and letdown of the liquid radioactive effluent processing system [KNF], and makeup of spent fuel 
+pools and controlled reactor bleeds.  
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 23 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.3.1.5.3 
+Gaseous Discharges 
+Gaseous effluents may originate from the Processing and Treatment System for Gaseous Radioactive 
+Effluent [KPL], nuclear HVAC System [KL], or Turbine Condenser Air Removal System [MAJ]. 
+The Processing and Treatment System for Gaseous Radioactive Effluent [KPL] processes gaseous 
+effluent from the primary circuit containing hydrogen and volatile fission products. At DRP4, the 
+design optioneering of the Gas Radioactive Effluent Processing System [KPL] was revisited and 
+resulted in a significant change to the baseline design which will yield significant benefits, in 
+particular with respect to radiological safety due to the elimination of the recirculation of 
+radionuclides [35].  
+The HVAC System [KL] provides HVAC for designated and undesignated areas within the Reactor 
+Island, to condition and supply air to the Reactor Island to maintain air quality, provide a pressure 
+cascade through the building, maintain required conditions for both processes and occupants, and 
+capture, transport and filter any airborne contamination prior to discharge. See Section 12.3.3 for 
+further details. 
+The Turbine Condenser Air Removal System [MAJ] removes non-condensable gases from the 
+secondary circuit in the event of small primary-to-secondary leaks within the steam generator tubes. 
+At DRP4, the design maturity of this system is low; any necessary provisions for abatement of 
+discharges will be incorporated through the design development process described in Section 
+12.3.1.1. 
+12.3.1.5.4 
+Sampling and Monitoring 
+The sub-systems within the Reactor Island Sampling Systems [KU] provide the functions to sample 
+systems that can lead to aqueous and gaseous discharges, enabling characterisation before 
+discharge or sentencing for re-treatment.  
+The Process and Emissions Radiation Monitoring System (PERMS) [KUK] provides direct monitoring 
+of emissions associated with the HVAC systems [KL], including monitoring of discharges from the 
+stack and monitoring of HVAC systems serving the MCR and Supplementary Control Room (SCR). It 
+also enables monitoring of process effluents by providing chemically representative samples of 
+effluent for offline laboratory analysis. 
+12.3.1.5.5 
+Solid Waste 
+Solid radioactive waste for the RR SMR can be broadly divided into two categories: 
+• 
+Wet solid radioactive waste including evaporator concentrates, resins, and backwashed 
+filter solids, arising from the CVCS [KB], Spent Fuel Pool Purification and Cooling System 
+[FAL] and Liquid Radioactive Effluent Treatment System [KNF]. Miscellaneous wet wastes 
+(such as sludges, oils, and solvents) may also arise from the plant. 
+• 
+Dry solid radioactive waste from the Reactor Island and the rest of the plant, e.g., used 
+PPE, filter casings, and other waste produced during maintenance. 
+The Solid Radioactive Waste Management System [KM] collects and treats radioactive solid effluents 
+for storage or dispatch. The preferred treatment of dry intermediate level waste (ILW) is 
+decontamination where the waste categorisation can be reduced to low level waste (LLW). If this is 
+not possible, it shall be packaged unencapsulated to not foreclose future treatment and disposal 
+options.  
+It is conservatively predicted that most wet solid waste will be ILW upon arising. However, some wet 
+solid waste will decay to below ILW boundary after 2 cycles. Boundary ILW/LLW waste will be stored 
+in duty-standby tanks and allowed to decay before treatment and disposal as LLW. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 24 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Given the high activity of resins and filter solids expected in the storage tanks, the design of the 
+Solid Radioactive Waste Management System [KM] and associated storage tanks [32] includes 
+features to minimise potential operator dose, including walls and shielding to restrict personnel 
+access, wide sweeping bends and full-bore pipes to minimise potential for settling and blockages, 
+and bunds beneath tanks to collect any leaks. 
+12.3.1.6 EMIT 
+The strategy and fundamental approach to the development of EMIT arrangements for SSCs [36] 
+presents a wide range of EMIT drivers and objectives including safety, reliability, and availability. At 
+DRP4, the approach developed is intended to inform the direction of travel for EMIT in the RR SMR 
+design stage and details the scope and high-level approach to relevant EMIT considerations to be 
+developed in the following phases.  
+This includes principles and guidance on the application of the ALARP principle to EMIT activities, 
+balancing the benefits of maintenance against the competing negative effects in support of the 
+ALARP demonstration to provide the right EMIT activities, at the right time, and how this is 
+incorporated into RR SMR processes and procedures. 
+The radiation protection design guidelines, Reference [19], discusses design features that when 
+incorporated in the design aim to mitigate dose to operators during EMIT activities. These are 
+considered normal operating practices and include, but do not preclude, flushing of systems, the 
+ability to undertake controlled draining following flushing, system isolation, all surfaces were 
+practicable to be decontaminatable, reduction of contamination traps, etc. Sampling or monitoring 
+will be undertaken to ensure the success criteria of these activities has been met. 
+EMIT arrangements are still to be developed from these principles and guidance, which will be 
+captured as Through-Life Activities (TLAs) in the RR SMR requirements management database. The 
+occupancy data obtained from these EMIT arrangements will also be used as inputs to the ongoing 
+design of radiation shielding and assessment of doses to support the ongoing reduction of risk to 
+ALARP.  
+The operational exposures to radiation, received through the undertaking of EMIT activities, can be 
+reduced ALARP is delivered in the RR SMR design with the implementation of design features that 
+have proven to reduce exposure ALARP. This in combination with the measures utilised in the RR 
+SMR design e.g. chemistry control regime and material selection, to minimise the radioactive source 
+terms and the impact of it build confidence that the ALARP case for EMIT activities will be 
+demonstrated. 
+12.3.1.7 Post-Accident Accessibility 
+The RR SMR is designed to facilitate effective emergency preparedness and response to accidents 
+that may result in a radioactive release, with arguments and evidence to underpin this claim provided 
+in E3S Case Tier 1, Chapter 19: Emergency Preparedness and Response [37]. 
+Chapter 19 sets out a significant body of treaties, laws, regulations, and guidance for design of the 
+RR SMR based on RGP and OPEX. Of relevance to radiation protection is that IRR17 remains 
+applicable to the occupational exposures that result from post-accident activities. Furthermore, 
+REPPIR imposes duties on dutyholders/licensees/permit holders to identify the hazards arising from 
+activities that have the potential to cause a radiation emergency, assess the consequences of the 
+radiation emergency and liaise with the local authority. 
+Emergency response and control facilities for the RR SMR include the MCR, SCR, Emergency 
+Response Centre (ERC), Technical Support Centre (TSC), Operational Support Centre (OSC), Access 
+Control Point (ACP), offsite ERC and offsite TSC. These facilities are being designed to facilitate 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 25 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+post-accident emergency response in accordance with RGP and OPEX, to ensure they remain 
+habitable and dose to responders is minimised to ALARP [31].  
+Many of the functions of these facilities relate specifically to the ability of the control rooms to 
+perform their functions in accident conditions, including design basis accident conditions and 
+severe accident conditions. The MCR is being designed to maintain habitability and tenability, with 
+the ability to transfer control between the MCR and SCR, and to maintain communication links 
+between the facilities and the plant.  
+Specific requirements are also placed onto the MCR for post-accident scenarios, including (but not 
+limited to) design to ensure individual personnel doses remain below numerical targets (<20 mSv) 
+through shielding and HVAC design (noting the principle of ALARP still applies regardless of 
+numerical targets), provision of diverse routes for access and egress, and provision of PPE [31].  
+At DRP4, the layout of the RR SMR considers claims to facilitate emergency response [38]. The SCR 
+is located outside the hazard shield in the Reactor Island Support Building, aligned in the East-West 
+direction with the MCR, which is itself inside the hazard shield. This location is chosen such that no 
+single Postulated Initiating Event (PIE) inside the hazard shield which renders the MCR inoperable, 
+can also disable the SCR. 
+The Severe Accident Management System [JRQ] supports on-site staff in making decisions for the 
+management of accidents, providing monitoring instrumentation and systems for preventive and 
+mitigative accident management. Further information is provided in E3S Case Tier 1, Chapter 7: 
+Instrumentation and Control [39]. 
+12.3.2 Shielding 
+12.3.2.1 Overview  
+The RR SMR radiation shielding forms an essential part of the overall objective to reduce the dose 
+to individuals to levels that are ALARP throughout the full lifecycle of the plant from initial 
+commissioning, operation, refuelling, and final decommissioning and disposal.  
+The shielding assessments described in the following sub-sections are undertaken in accordance 
+with the RR SMR shielding policy [18] and the radiation physics and shielding methodology report 
+[40], with further detail of the assessments and how they are supporting the design development 
+and demonstration of ALARP provided in the radiation shielding topic report [41]. This topic report 
+is currently aligned with DRP  1 but as the design is iterated shielding analysis is being performed to 
+substantiate the shielding for DR4. The results of this analysis will be summarised in a series of Block 
+level reports representative of the DRP4 design, followed by an updated of the radiation shielding 
+topic report to the DRP4 design. These will be presented in Version 4 of the generic E3S Case 
+12.3.2.2 Reactor Island Shielding Basis of Design 
+The basis of the shielding assessments undertaken for DRP2, and currently being undertaken for 
+DRP4, associated with normal operation is the radiation shielding basis of design [42]. This reflects 
+the geometry and associated materials for SSCs within the primary containment, including the RPV, 
+RPV internals, reactor core, refuelling cavity, integrated head package, steam generators, reactor 
+coolant pumps, primary circuit pipework, pressuriser, refuelling pool, outer containment including 
+the lower dome containment, reactor support structure and refuelling cavity seal and their 
+preliminary neutron shielding designs, other systems containing radioactive material, the inner 
+hazard shield and buttresses that surround the interspace, and any additional structures and 
+equipment of relevance for the radiation shielding calculations such as the CVCS [KBA] heat 
+exchanger shielded bunker. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 26 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Full details of these geometries, along with associated Computer Aided Design (CAD) models for use 
+in radiation shielding analysis calculations, are provided in the shielding basis of design report [42], 
+which also includes detailed source term data for the reactor fuel, the primary circuit and associated 
+components such as the steam generators, reactor coolant pumps, and pressuriser, and an overview 
+of the analytical codes and methodologies to be used in assessments. This is the most recent version 
+of the shielding basis of design, which is aligned with DRP4. Analysis associated with the previous 
+DRP2 design was performed using the previous issue of the shielding basis of design. 
+Given the iterative nature of the E3S analysis to support the ongoing design development, the 
+shielding assessment that is presented within this chapter is primarily based on the DRP2 layout. The 
+DRP2 shielding assessment has been used to further develop the continued iteration and 
+optimisation of the layout, which has been issued as part of the DRP4. Therefore, shielding 
+assessments are being reassessed for the DRP4 layout design and the results of this analysis will be 
+presented in Version 4 of the generic E3S Case.  
+12.3.2.3 Primary and Secondary Shielding  
+The assessment of dose rates due to normal operation of the reactor at DRP2 incorporates the 
+shielding structures present in the design that ensure dose rates due to direct shine from the 
+operational reactor remain ALARP. These structures include the lower down concrete and RPV 
+cavity, the RPV support structure and associated neutron shielding ring, the refuelling cavity seal 
+and associated neutron shielding ring, the steam generator enclosures, and associated walls of the 
+refuelling cavity and refuelling pool, and the inner hazard shield and buttresses around the 
+interspace. 
+The shielding incorporated into the RPV support structure and the refuelling cavity seal is likely to 
+comprise a borated concrete material, but full optioneering on this material selection has not yet 
+been performed and represents future work to be undertaken as the design develops. The thickness 
+and extent of this shielding is being optimised against the need for a gap to allow for steam release 
+to prevent pressure build-up during a Loss of Coolant Accident (LOCA), as well as the accessibility 
+requirements for EMIT of the RPV support structure. 
+Dose rates due to the reactor at normal operation are also assessed for other areas outside of the 
+inner hazard shield that surrounds the interspace, including the Safety Fluids Block, EC&I Block, 
+MCR, and Fuelling Block. In all areas the dose rates were <0.5 μSv h-1 and in many cases significantly 
+lower. Areas with penetrations in the hazard shield for access (e.g. doorways) have also been 
+assessed to determine future requirements for additional features, such as shield doors, that are 
+required to ensure dose rates remain acceptable. 
+The assessments performed at DRP2 show a degradation of shielding performance compared to the 
+DRP1 assessments, which is largely due to changes in the SG enclosures and the location of the 
+Pressuriser. These deficiencies, identified in this analysis, have been iterated upon for the DRP4 
+design, which has the Pressuriser located in an area shielded by the surrounding In-Containment 
+Water Storage System (and the height of the SG enclosures raised to align with the DRP1 design). 
+Therefore, the combination of this DRP2 analysis and the design iteration that has been undertaken 
+gives confidence that the DRP4 design will be capable of providing an ALARP solution for the 
+primary and secondary shielding.  
+As the design is iterated, shielding analysis is being performed to substantiate the primary and 
+secondary shielding for DRP4. The results of this analysis will be presented in Version 4 of the 
+generic E3S Case. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 27 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.3.2.4 Auxiliary Block Shielding  
+The Auxiliary Block contains the majority of the active waste systems for storing and processing 
+aqueous and gaseous radioactive waste, as well as the purification elements (filters and Ion Exchange 
+Columns (IXCs)) for the Spent Fuel Purification System [FAL]. These systems include the Liquid 
+Radioactive Effluent Processing System [KNF], Gaseous Radioactive Effluent Processing System, and 
+the Storage System for Wet and Solid Radioactive Waste [KME] and are comprised of tanks, 
+components such as valves and pumps and other, more specialised items, and pipework that contain 
+radioactive material produced via the treatment of reactor coolant, located downstream of the CVCS 
+[KB] (see Section 12.3.1.5 for further details on these systems). 
+Bulk shielding assessments have been performed on all these systems for the DRP4 layout, with 
+consideration also given to large penetrations such as doorways, and indicative penetrations for 
+piping and other services. All systems require some level of shielding to ensure dose rates within 
+the wider Auxiliary Block remain acceptable and these assessments show that the bulk shielding 
+performance of the DRP4 layout is generally adequate to achieve the defined radiation zoning for 
+the Auxiliary Block and will contribute to achieving ALARP doses to operators.  
+These assessments also identify requirements for shield doors associated with tank and process 
+rooms for these systems, as well as areas for further design optimisation associated with indicative 
+service penetrations. As the design iterates these features will be further optimised to ensure ALARP 
+dose to operators within the Auxiliary Block, and additional penetration locations will be assessed as 
+the layouts for these services are developed. 
+These bulk shielding assessments identified that the highest dose rates are due to the ILW Resin 
+Storage Tank [KME20] and that the bulk shielding associated with the tank space containing this 
+tank, which was defined in assessments of the DRP2 design, will require further refinement, as dose 
+rates are slightly elevated through the northern and southern walls, although still in line with 
+radiation zoning requirements.  
+Additionally, elements of the Reactor Island Drainage System [KTA] are located in the Auxiliary Block 
+to provide drainage solutions to the systems within the block. At DRP4 the design maturity of this 
+system is still low, but the [KTA] tanks are located in the shielded areas associated with the systems 
+for which they are providing drainage and will contain source terms no worse than are present in 
+those systems, and at lower volumes. Therefore, the bulk shielding for the [KTA] system elements 
+located in the Auxiliary Block will ensure dose rates due to this system are acceptable. 
+At DRP4, the bulk shielding solutions are provided by concrete shielding incorporated into the Civil 
+Kit of Parts (CKoP). Future optimisation of EMIT activities associated with these systems will identify 
+areas where further local or temporary shielding may be required. 
+12.3.2.5 Safety Fluid Systems Block Shielding 
+The Safety Fluid Systems Block contains a number of systems, many of which will not contain 
+radioactivity, but a number of which will. These systems include the Cold Shutdown Cooling System 
+[JNA], the Fuel Pool Cleaning System [FAK], the Emergency Boron Injection System [JDK], the High 
+Pressure Injection System [JND], and elements of the Reactor Island Drainage System [KTA]. The 
+[JGK] and [JND] systems will not contain radioactive effluent under normal operations; however, 
+under certain accident conditions that require their use, they may be left containing residual 
+radioactivity. 
+At DRP4, the Safety Fluid Systems Block, which is actually two separate, segregated blocks divided 
+by the Fuelling Block containing separate trains of the systems contain therein, is divided into inner 
+and outer areas, separated by a civil shielding structure. The inner area, closest to the Fuelling Block, 
+contains the [JNA], [FAK], and [JDK] systems, as well as elements of the [KTA] system. The outer area 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 28 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+contains the [JND] system and elements of the [KTA] system. Both areas also contain other systems 
+(e.g. the Component Cooling System [KAA]) but these are not important from a radiological 
+perspective. 
+Bulk shielding assessments of the [JDK] and [JND] systems performed for the DRP1 layout have 
+demonstrated that dose rates associated with these systems are low and do not require bulk 
+shielding provision, and these conclusions remain valid for the DRP4 layout. As the design develops 
+and EMIT requirements for these systems, and other systems located in the same vicinity as these 
+systems, are further developed these conclusions will be re-examined and consideration for local or 
+temporary shielding will be made to ensure that the design is optimised and dose to operators is 
+ALARP. 
+Bulk shielding assessments of the [FAK] system performed for the DRP2 layout have also shown that 
+dose rates associated with this system are low, and it is unlikely to require specific bulk shielding 
+provisions, and these conclusions remain valid for DRP4, with updated assessments underway that 
+will be presented in Version 4 of the generic E3S Case. Further optimisation will be undertaken as 
+the design develops and EMIT requirements for the system and other systems in the vicinity, and the 
+operation of this system and connected systems, mature. As this system is located in an open area 
+within the Safety Fluid Systems Block this optimisation will also consider other sources of dose in 
+the area, and the impacts of combining multiple small dose rates from different systems to ensure 
+that dose rates are optimised and operator doses remain ALARP. 
+Bulk shielding assessments of the [JNA] system for the DRP2 layout have shown that this system 
+requires bulk shielding provision, with the worst-case dose rates associated with the system due to 
+crud burst, a chemistry related activity that occurs at the start of the outage period and lasts for a 
+short time as the RCS is purified up by the CVCS [KB] system. These conclusions on bulk shielding 
+requirements remain valid for DRP4. As this system is located in an open area within the Safety Fluid 
+Systems Block within the modular stack, provision of this shielding via a CKoP solution is impractical. 
+Therefore, design activities are underway to develop a local shielding solution for this system that 
+will ensure dose rates in the wider Safety Fluid Systems Block remain in line with the defined 
+radiation zoning for the area and are ALARP. 
+Additionally, elements of the Reactor Island Drainage System [KTA] are located in the Auxiliary Block 
+to provide drainage solutions to the systems within the block. At DRP4 the design maturity of this 
+system is still low, but the [KTA] tanks are located in the basement level of the Block at the base of 
+the modular stacks and will contain source terms no worse than are present in those systems, and at 
+lower volumes. For those systems located in the outer area this means that the [KTA] tanks will be 
+inactive and require no shielding provision. For those systems located in the inner area, the worst-
+case for the [KTA] system would be a leak into this system from the [JNA] system during crud burst. 
+As with the [JNA] system, provision of this shielding via a CKoP solution is impractical, therefore 
+design activities are underway to develop a local shielding solution for this system. Therefore, the 
+shielding for the [KTA] system elements located in the Safety Fluid Systems Block will ensure dose 
+rates due to this system are acceptable. 
+Space for shielding of the block via CKoP solutions, including segregation of the inner and outer 
+areas of the block, is allocated in the layout based on thicknesses that can minimise dose rates to 
+ALARP, noting further refinement of the bulk shielding assessment is required to account for 
+refinement in source terms and final layouts. Once finalised, detailed assessments will be required 
+to model penetrations in the shielding for pipework, HVAC, etc. 
+12.3.2.6 Fuel Handling Operations Shielding  
+Fuel handling operations span across the Fuelling Block and within primary containment, where the 
+refuel pool and cavity are located, with the fuel transfer channel bridging the gap between the refuel 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 29 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+pool and the upender pit to allow transport of fuel assembles into and out of primary containment. 
+Within the Fuelling Block, there are three primary areas of interest, the upender pit, spent fuel pool, 
+and cask loading pit. 
+The main source of radioactivity associated with these fuel handling operations is the spent fuel 
+assemblies, which are handled individually, and stored in racks within the spent fuel pool. The 
+transiting spent fuel assemblies and the spent fuel assemblies in the racks are the bounding sources 
+the determine bulk shielding thickness for the walls of pits and pools, and the required level of water 
+coverage, which is driven by a transiting fuel assembly. 
+Other prominent sources of radioactivity are the upper and lower internals of the RPV, which are 
+removed and stored in the refuel pool inside containment as part of refuelling and outage activities, 
+and the pool water itself. 
+Bulk shielding assessments have been performed on the DRP4 layout for fuel handling operations 
+both inside and outside of containment. These assessments considered dose rates through the refuel 
+pool and cavity walls, dose rates above the pools due to a transiting fuel assembly, internals 
+movements, upper internals lifts, and upper and lower internals combined lifts, dose rates due to a 
+dropped fuel assembly, dose rates through the spent fuel pool walls due to the fuel racks, including 
+an incorrectly loaded rack, and the closest approach of a single fuel assembly, dose rates above the 
+spent fuel pool due to the fuel racks, dose rates around the fuel transfer channel shielding, and dose 
+rates from unshielded new fuel. 
+These assessments showed that the bulk shielding and level of water coverage provided in the DRP4 
+layout for the Fuelling Block and fuel transfer channel will reduce dose rates to levels in line with 
+the radiation zoning requirements, and which are generally likely to be acceptable. Leak chase 
+channel, which will form local weaknesses in this bulk shielding, were also assessed and shown to 
+not impact this conclusion. Dose rates at the pool side associated with the pool water are also in line 
+with the radiation zoning requirements, including the contribution from a lifted fuel assembly. Dose 
+rates associated with new fuel were also in line with OPEX and will be able to be managed to ensure 
+dose to operators in ALARP. 
+For the in containment shielding provided in the DRP4 layout for the walls of the refuel pool and 
+cavity, further optimisation will be required as the design develops and occupancy requirements in 
+the area outside of these walls during outages become more mature. Certain lifts of the RPV internals 
+will, due to height restrictions, require the top of the upper internals to breach the surface of the 
+water, leading to elevated dose rates within primary containment. This is an infrequent, once every 
+10 year activity, and will be managed by evacuating non-essential personnel from the area and 
+carefully controlling the exposure of any operators required to remain during the lift. This is in line 
+with similar operations on operating plants and will be refined and optimised as the design develops, 
+with particular attention given to the use of remote operations to eliminate dose to operators from 
+this activity. 
+For DRP4, assessments based on comparable OPEX for fuel export in shielded casks performed for 
+DRP1 remain valid. These assessments will be updated and refined as this process is further 
+developed.  
+The outputs of this assessment and provision of space for fuel handling systems have been 
+incorporated into the layout of the Fuelling Block and within primary containment, where the size 
+and shape of the pool structures is a significant factor.  
+12.3.2.7 Waste Processing Block Shielding 
+The Waste Processing Block will house plant and equipment of the Processing and Treatment System 
+for Solid Radioactive Waste [KMA], for the processing of wastes from reactor operation. Wet solid 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 30 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+wastes will be processed, packaged and exported in two streams: ILW; and LLW. Dry LLW will be 
+decontaminated, sorted and sent for disposal via an appropriate route. The block is divided into Wet 
+and Dry areas, with wet solid waste processed in the Wet area and dry solid waste in the dry area. 
+Bulk shielding properties of the Waste Processing Block design at DRP4, as well as operational dose 
+rates where operators are expected to be in the vicinity of active material, have been assessed. 
+Various shielding thicknesses of waste packages were also assessed. 
+The dose rate throughout the facility was calculated for a range of scenarios based on the current 
+understanding of the waste processing operations to be undertaken, including processing and 
+packaging of wet LLW and wet ILW; and storage of a Half-Height International Standards 
+Organisation (HHISO) container filled with dry LLW. 
+The bulk shielding of the design of the Wet area will reduce the dose rate external to the facility, 
+due to waste present in the encapsulation tunnel, to below the threshold for an undesignated area. 
+The bulk shielding surrounding the batching tanks was found to achieve dose rates in line with the 
+defined radiation zoning for the area. The bulk shielding of the Dry area is found to be sufficient to 
+achieve dose rates below the threshold for an undesignated area external to the facility. 
+Temporary shield walls are required in the waste encapsulation tunnel in the Wet area for all 
+operations where the north shield doors are open. These are present in the DRP4 design; however, 
+additional optimisation of the shielding to the north of the facility will be undertaken as the design 
+develops, as dose rates may be elevated to the north of the facility without the addition of more 
+shielding at the roller-shutter door to the receipt area located between the Wet and Dry areas, which 
+is the route for export of packages from the facility.  
+The external dose rates for an overpacked stillage of four drums, for various thicknesses of steel 
+overpack, are also presented, to inform future decisions on waste handling and transport. 
+Optimisation of the design of these overpacks will be undertaken as the design develops. 
+12.3.2.8 Containment and Interspace Shielding 
+Much of the major shielding provision for interspace and containment is discussed in Section 12.3.2.3, 
+but that section is focussed on shielding of the reactor and primary circuit during normal operation 
+and there are other systems that require radiation shielding in the area. The primary system that this 
+applies to is the CVCS [KB] system, which is further comprised of two sub-systems that are of 
+relevance when considering radiation shielding, the Level and Volume Control System [KBA] and the 
+Coolant Purification System [KBE]. 
+The [KBA] system takes a feed from the RCS, passes it through regenerative and non-regenerative 
+heat exchangers to cool it, before sending it to the [KBE] system, which removes impurities including 
+radioactive species via backwashable filters and IXCs from the primary coolant, and then back to the 
+RCS via a volume control tank, the regenerative heat exchanger, and charging pumps. 
+As these systems are drawing primary circuit coolant directly from the RCS, they represent a 
+significant radioactive source during normal operation, and the [KBE] system will accumulate very 
+high levels of radioactivity throughout a cycle, particularly on the IXCs. This accumulation of activity, 
+combined with the deposition of activity on the inner surfaces of components such as pipes, pump, 
+and heat exchangers, means that even during outage these systems remain a significant source of 
+radioactivity that requires radiation shielding. 
+Bulk shielding assessments have been undertaken on the components of these systems for the DRP2 
+design that have fed into the layout and civil structural provisions of the DRP4 design, with the [KBA] 
+heat exchangers located in a dedicated shielded bunker within primary containment, the charging 
+pumps located in a shielded room in the northern wing of the interspace, and the filters and IXCs of 
+the [KBE] system, as well as the volume control tank of the [KBA] system, located within the shielded 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 31 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+civil buttress in the north-western corner of the interspace. Additional bulk shielding is provided 
+within the buttress for the [KBE] filters and IXCs, as the bulk shielding assessments demonstrated 
+that these components required additional shielding above that provided by the buttress civil 
+structure. 
+Pipework and valves associated with these systems is, where possible, also located in the shielded 
+bunker or buttress civil spaces; however, pipe runs across the interspace are unavoidable and 
+further development on the shielding around these pipes will be undertaken as the maturity of their 
+layout increases. Shielding requirements for these pipes have been derived and will be used to 
+inform this shielding design to ensure dose rates can achieve the defined radiation zoning for the 
+interspace areas both during critical operation and outage. 
+The shielding provided for these systems in the DRP4 design will therefore allow dose rates due to 
+these systems to be reduced to acceptable levels that align with the radiation zoning and allow 
+ALARP doses to operators performing activities in the areas surrounding these systems. 
+12.3.3 Ventilation 
+The RR SMR HVAC systems [KL] provide the primary means for minimising the levels of airborne 
+contamination in occupied areas, providing decontamination of intake air through filtration to 
+prevent, So Far As Is Reasonably Practicable (SFAIRP), discharge of airborne contamination to 
+employees and to prevent release of airborne activity to the other persons during normal operations.  
+The radiation protection design philosophy is to minimise dose from airborne activity to negligible 
+levels through containment. Furthermore, the structured approach to minimising the source term, 
+e.g., through boron-free chemistry regime and material selection, support hazard reduction and 
+reduction in potential airborne contamination such that ventilation can provide effective risk 
+management under normal operating conditions.  
+The HVAC systems [KL] are designed to UK and international regulations, codes and standards, [19]. 
+RGP and guidance, on ventilation system design for nuclear reactors [30] [43], is also taken into 
+account. The HVAC systems [KL] condition and supply air to the Reactor Island to maintain air quality, 
+provide a pressure cascade through the building, maintain required conditions for both processes 
+and occupants, and capture, transport and filter any airborne contamination. This filtration is 
+performed by dedicated High Efficiency Particulate Air (HEPA) filters and carbon filters. 
+The key design and performance criteria for the HVAC systems [KL] is to ensure correct cascade 
+airflow from lower to higher contamination classified areas, and never from higher to lower 
+contamination classified areas, informed by the classification scheme outlined in Table 12.3-2.  
+The design of the HVAC systems [KL] also aims to reduce occupational dose that could occur from 
+changeout of the HEPA filters. The filters are designed to a safe change configuration, in line with 
+UK RGP, so that the contamination captured by the filters is contained during changeout operations, 
+minimising risk to maintenance personnel.  
+No shielding is provided on the HEPA filters, informed by OPEX from other operating nuclear power 
+plants where the dose rates on filters during normal operation are low, which is expected to be the 
+case for the RR SMR design.  
+The need for temporary shielding during HEPA change operations will be explored as the 
+assessment of fault modes is progressed. Requirements are also placed onto the HVAC systems [KL] 
+to ensure MCR habitability in fault and accident conditions [31] (Section 12.3.1.7). 
+Further information on the HVAC systems [KL] is provided in E3S Case Tier 1, Chapter 9A: Auxiliary 
+Systems [5]. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 32 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.3.4 Monitoring of Individuals and Working Areas 
+The RR SMR radiation protection design guidelines [19] specify the need for installed and portable 
+instrumentation, to ensure radiological monitoring and alarming upon high dose rates and high 
+airborne activity concentrations. The guidelines specify that such systems are capable of being read 
+remotely by radiation protection personnel outside the radiation-controlled area in line with RGP. 
+Installed radiation and contamination monitoring utilised for working area monitoring that is 
+required to function following post-accident, will facilitate transfer of radiation and contamination 
+monitoring data, enabling safe accessibility post-accident. The requirements to maintain instrument 
+functionality forms part of the dedicated Radiation Monitoring [CR] system, covered in E3S Case 
+Tier 1, Chapter 7: Instrumentation and Control, Reference [39]. 
+These guidelines are being implemented into the RR SMR design through a dedicated Radiation 
+Monitoring [CR] system, covered in E3S Case Tier 1, Chapter 7: Instrumentation and Control [39], 
+noting at DRP4 the maturity of this system is low. The locations of monitoring instrumentation are to 
+be strategically placed based upon the associated radiological risks throughout the plant, informed 
+by dose and airborne activity assessments (see Section 12.4). 
+Furthermore, space is allocated the layout of the Reactor Island support building for the storage, 
+function checking, energy calibration and maintenance of portable instrumentation, a health physics 
+laboratory, and an RPCC. The RPCC will allow remote monitoring of worker doses in real time via 
+teledosimetry (among other functions), so that the dose rate and dose workers are getting can be 
+monitored in real time. 
+The implementation of a personnel monitoring system will be enabled by the [CR] design 
+architecture. The eventual selected dosimetry system will be determined by the future licensee. 
+Further information on the design of the Radiation Monitoring [CR] system and the development of 
+other areas/systems such as the RPCC will be presented in future revisions of the generic E3S Case.  
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 33 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.4 Dose Constraints and Dose Assessment 
+12.4.1 Radiological Safety Criteria 
+The RR SMR numerical dose criteria for normal operation are derived from the ONR SAPs Targets 1 
+– 9, including BSLs and BSOs for whole-body effective dose to individual workers and the public. 
+These are presented in Table 12.4-1, and are aligned with the full list of RR SMR numerical targets 
+presented in E3S Case Tier 1, Chapter 3: E3S Objectives & Design Rules [15]. Further justification of 
+these limits is provided in the dose management policy [16].  
+The dose criteria are consistent with international recommendations for dose limits, which are 
+derived from European recommendations based on the ICRP. As such, a dose management policy 
+based on UK legislation will in most cases also ensure compliance with international standards. In 
+practice, the design of the RR SMR will drive towards minimisation to doses to ALARP irrespective 
+of these limits, with comparison to RGP and OPEX. 
+Table 12.4-1: Individual Dose Criteria for Normal Operations 
+Collective dose targets are also established for the RR SMR. Whilst not a legal requirement, it is 
+good practice to compare annual doses with a view to employing further dose reduction measures. 
+As a starting reference point, a BSL of 200.0 person-mSv per plant (ten times the individual dose 
+limit) and BSO of 20.0 person-mSv per plant (one tenth of the proposed collective dose BSL) will be 
+assumed for critical operations.  
+Supplementary dose limits of 200 and 20 person-mSv per plant for the BSL and BSO respectively 
+will be applied during years where a shut down operations and maintenance occurs. During the 
+periods of shut down operations and maintenance, the annual combined collective dose limit will be 
+400 person-mSv (BSL) and 40 person-mSv (BSO) per plant. These levels will be reviewed and revised 
+as the design progresses. 
+Description 
+Annual Dose (mSv)  
+BSL 
+BSO 
+Employees (Classified Radiation Workers) 
+Effective dose in a single year to any individual radiation worker 
+on site 
+20.0 
+1.0 
+Average effective dose to defined groups of radiation workers at 
+a particular site or managed by single operator 
+10.0 
+0.5 
+No person shall receive effective doses to organs greater than 
+the statutory dose limit defined in IRR 2017 
+Statutory 
+Limit 
+- 
+Employees (Non-Radiation Workers) 
+Effective dose to an individual 
+2.0 
+0.1 
+Other Persons 
+ 
+ 
+Effective dose to other persons, e.g., a typical member of the 
+public of the critical group from operations and discharges from 
+the whole site 
+1.0 
+0.02 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 34 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Supplementing the dose criteria is a set radiation zoning maps for the plant [44], that define the 
+anticipated radiation zoning in areas across the plant and provide an indication of expected dose 
+rates. These zoning maps have been derived for the DRP2 layout but can be generally read across 
+to the DRP4 layout, and as the design is iterated these zoning maps will be updated to reflect the 
+DRP4 layout. These updated zoning maps will be presented in Version 4 of the generic E3S Case.   
+12.4.2 Normal Operations Exposure Assessments 
+12.4.2.1 Overview 
+The following sub-sections summarise the initial worker and public dose assessments during power 
+operations and shutdown/refuelling for normal operations (including plant states design basis 
+condition (DBC)-1 and DBC-2i for abnormal conditions). The dose assessments are based on the RD6 
+layout and design and are used as a baseline to inform development of the design features at DRP4 
+described in Section 12.3, and beyond as the design iterates to DRP4. The initial dose assessments 
+are compared against numerical targets in Section 12.4.1 to provide confidence that the design can 
+achieve the BSLs and can be reduced to ALARP, driving towards the BSOs.  
+The confidence that doses to operators and the public are reduced ALARP stems from the common 
+design features implemented within the RR SMR design that facilitates the reduction of said doses. 
+These design features are commonplace in conventional PWR designs. The RR SMR design also 
+includes those design features and controls implemented post design, e.g. SG material selection, 
+chemistry controls, Zinc addition during hot functional testing, etc. that have seen doses to 
+operators significantly reduced in operational plants. 
+The initial dose assessments summarised in this chapter will continue to be updated in each revision 
+of the generic E3S Case as the design matures and RR SMR operations and maintenance data is 
+developed. Version 4 of the E3S Case will also include assessment of dose to intervention personnel 
+responding to accidents, which are not covered at DRP4.  
+Further detail of the dose assessments and how they are supporting the design development and 
+demonstration of ALARP is provided in the worker and public dose topic report [45]. The outputs 
+from these assessments are summarised in sections 12.4.2.2 to 12.4.2.3. 
+12.4.2.2 Worker Dose 
+12.4.2.2.1 
+Fuel Handling Operations 
+Initial worker dose assessments for fuel handling operations have been undertaken based on the 
+shielding arrangements for the RPV and fuelling block, described in sections 12.3.2.3 and 12.3.2.6 
+respectively. OPEX data described in Reference [46] has also been utilised to inform dose rates in 
+the reactor cavity, refuel pool, and spent fuel pool, as well as data on operational tasks. 
+For new fuel import and refuel activities outside of primary containment, the collective dose is 
+estimated to be 6.7 person-mSv in a typical outage, or 10.4 person-mSv during a worst-case outage. 
+The highest dose individual activity for this process is assessed to be vacuum can sipping during 
+fuel assembly reconstruction at 2.2 person-mSv, and a maximum individual dose of 0.3 mSv.  
+For fuel handling operations within primary containment, the collective dose is estimated to be 30 
+person-mSv in a typical outage, or 48.3 person-mSv for a worst-case outage. The most onerous task 
+is not performed every outage, which is drive rod removal, which leads to a collective dose of 8.9 
+person-mSv and a maximum individual dose of 4.5 mSv. The most onerous task performed in a typical 
+outage is loading fuel into the core, which leads to a collective dose of 5.8 person-mSv and a 
+maximum individual dose of 2.9 mSv. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 35 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Cask loading operations are estimated based on OPEX as a cask solution for RR SMR is still to be 
+selected at DRP4, with a collective dose for a single cask estimated to be 6.5 person-mSv on average, 
+with a maximum individual dose of 1.94 mSv. Cask loading is deemed a critical operation in relation 
+to the collective dose targets specified in Section 12.4.1.  
+Comparison of doses against numerical targets in in Section 12.4.1 illustrates that the design for fuel 
+handling operations will not challenge BSLs. There is also significant scope to optimise the 
+operations and the design as it matures to drive doses to ALARP and towards the BSOs, including 
+remote operations, additional shielding, and further optimisation of the source terms.  
+Updated dose assessments reflecting these design developments and general design iteration from 
+DRP1 to DRP4, are ongoing and will be presented in Version 4 of the generic E3S Case.  
+12.4.2.2.2 
+Maintenance Dose Assessment 
+Initial worker dose assessments to operators cover maintenance activities during power operations 
+and shutdown. At DRP1, the internal and external dose assessment utilises OPEX data for comparable 
+plants described in Reference [47] to identify the highest dose tasks, to determine an estimate of the 
+collective dose uptake for the RR SMR. This assessment indicates that the RR SMR will be able to 
+meet the collective dose BSL and can be driven towards the BSO as specific maintenance tasks for 
+the RR SMR are developed.  
+The assessment also indicates that the RR SMR design will ensure that average dose to employees 
+working with ionising radiation will be below the BSO, and that maximum individual doses will be 
+driven down towards the BSO value such that they will be ALARP. 
+Updated dose assessments reflecting design iteration from DRP1 to DRP4 that will provide RR SMR 
+specific collective and individual dose estimates for operators are ongoing and will be presented in 
+Version 4 of the generic E3S Case. 
+12.4.2.3 Other Workers and the Public Dose 
+External dose assessments aligned with the DRP2 design for direct shine dose to other workers 
+onsite and members of the public during power operations, for the reactor and primary coolant 
+source terms, are described in [48], with a 2000-hour occupancy assumed for other workers and 
+8760-hour occupancy assumed for members of the public, with no shielding factors applied for time 
+assumed indoors.  
+The peak annual dose to other workers is 69 μSv at the peak of the berm. The peak annual dose to 
+a member of the public is calculated to be 90 μSv at the site fence, reflecting the need to increase 
+the thickness of the hazard shield roof above primary containment, as the dose to a member of the 
+public is greater than the BSO in the DRP2 design.  
+Due to this shortfall, these assessments also included a sensitivity study on the hazard shield roof 
+thickness and recommended an increase to {REDACTED} m concrete, which has been incorporated 
+in the DRP4 design. This sensitivity study indicates that direct shine dose from the reactor operation 
+at the site fence will be of the order of 1 to 2 μSv, which gives confidence that annual dose to both 
+other workers and members of the public for the DRP4 design will be below the BSO. Detailed 
+assessments to confirm this are ongoing, with the results to be presented in Version 4 of the generic 
+E3S Case. 
+The assessment does not consider dose from future storage facilities such as the ILW store or interim 
+spent fuel store due to low design maturity of these facilities. Dose constraints are placed onto the 
+design of these facilities with the aspiration to ensure worker and public dose is reduced to below 
+BSOs [45], as described in Section 12.4.1 and [18]. Confidence in the ability of the design to achieve 
+this is gained from the fact that comparable designs of the facilities have been able to achieve public 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 36 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+doses below the BSO with similar stores considered. Further assessment of the contribution from 
+these facilities will be presented in Version 4 of the generic E3S Case. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 37 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.5 Radiation Protection Programme 
+A radiation protection programme describing the administrative measures, equipment, 
+instrumentation, facilities, and procedures for the RR SMR will be developed by the future 
+dutyholder/licensee/permit holder, consistent with the development of operational programmes in 
+E3S Case Tier 1, Chapter 13: Conduct of Operations [49]. This is captured as a commitment on the 
+future dutyholder/licensee/permit holder:  
+Commitment on Future dutyholder/licensee/permit holder C12.1: The future dutyholder/ 
+licensee/permit holder shall develop a radiation protection programme describing the 
+administrative measures, equipment, instrumentation, facilities, and procedures for the RR SMR. 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 38 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.6 Conclusions 
+12.6.1 Conclusions and Forward Look 
+This chapter provides the holistic arguments and evidence for how exposures of ionising radiation 
+are reduced to ALARP throughout the lifecycle of the RR SMR facility, to achieve the claims in 
+Section 12.0.3. 
+The arguments and evidence presented in chapter 12 to meet the claims at Version 3 include 
+radiation protection policies and design guidance that communicate the principles and 
+requirements of IRR17, which are embedded into the design decision and optioneering processes. A 
+general set of radiation protection design requirements are also established in the RR SMR 
+requirements management system as non-functional system requirements, which are applied to SSCs 
+through engineering processes. The application of these processes supports the ongoing design of 
+the RR SMR to minimise radioactive source terms and facilitate the design of the RR SMR to minimise 
+dose to ALARP through the application of the hierarchy of controls.  
+Ongoing HAZID and HAZOP studies undertaken early in the design stages strengthen the 
+application of radiation protection throughout the RR SMR, with identification of potential radiation 
+and contamination hazards and incorporation of measures to address any shortfalls. Initial dose 
+assessments also provide confidence that the design of the RR SMR can achieve the numerical 
+targets defined for the RR SMR [15] and in all cases can reduce doses to ALARP.  
+Further arguments and evidence to underpin claims will be developed in line with the E3S Case 
+Route Map [2] and reported in future revisions of the generic E3S Case, which will further build 
+confidence that the RR SMR can deliver its fundamental E3S objective. This broadly includes: 
+• 
+Arguments and evidence to demonstrate the minimisation of radioactivity (including 
+chemistry choices, material choices, cobalt inventory, etc.). 
+• 
+Development of EMIT activities to develop RR SMR occupancy data for shielding and 
+dose assessment. 
+• 
+Further iterations of current shielding assessments to inform the shielding design, 
+including assessments for the primary containment at power and during outage, 
+additional assessments for SSCs, radioactive material transport containers, and waste 
+stores. 
+• 
+Further development of the Radiation Monitoring [CR] system and its design for radiation 
+protection, for example location based on dose rates. 
+• 
+Development of downstream sources terms and further iterations of the current worker 
+and public dose assessments to demonstrate reduction of dose to ALARP during normal 
+operation, and additional dose assessments for intervention personnel responding to 
+accidents. 
+• 
+Calculative dose assessments. 
+• 
+Future application of novel techniques that support reduction of radiation exposures. 
+ 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 39 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.6.2 Assumptions and Commitments on Future Dutyholder / 
+Licensee / Permit Holder 
+Table 12.6-1: Assumptions and Commitments on Future Dutyholder/Licensee/Permit 
+Holder 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Assumption/Commitment  
+ID 
+Description  
+Commitment 
+C12.1 
+The future dutyholder/licensee/permit holder shall 
+develop a radiation protection programme describing 
+the administrative measures, equipment, instrumentation, 
+facilities, and procedures for the RR SMR 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 40 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.7 
+References 
+ 
+[1]  Rolls-Royce SMR Limited, SMR0004294 Issue 4, “Environment, Safety, Security and 
+Safeguards  Case Version 3, Tier 1, Chapter 1: Introduction,” August 2025. 
+[2]  Rolls-Royce SMR Limited, SMR0002155 Issue 4, “E3S Case Route Map,” August 2025. 
+[3]  Rolls-Royce SMR Limited, SMR0003977 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 15: Safety Analysis,” August 2025. 
+[4]  Rolls-Royce SMR Limited, SMR0004982 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 20: Chemistry,” August 2025. 
+[5]  Rolls-Royce SMR Limited. SMR0003863 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 9A: Auxiliary Systems,” August 2025. 
+[6]  HM Government, “The Ionising Radiations Regulations 2017 SI 2017/1075,” January 2018. 
+[7]  HSE, “Work with ionising radiation, Ionising Radiations Regulations 2017, Approved Code of 
+Practice and guidance,” 2018. 
+[8]  HM Government, “The Environmental Permitting (England and Wales) Regulations 2016 SI 
+2016/1154,” December 2016. 
+[9]  HM Government, “Health and Safety at Work etc. Act 1974 c37,” July 1974. 
+[10]  UK Statuatory Instruments 1999 No.3242, “The Management of Health and Safety at Work 
+Regulations 1999”. 
+[11]  UK Public General Acts 1965, “Nuclear Installations Act 1965”. 
+[12]  HSE, “Radiation (Emergency Preparedness and Public Information) Regulations 2019 
+(REPPIR)”. 
+[13]  HSE, “The Radiation (Emergency Preparedness and Public Information) Regulations 2019 
+Approved Code of Practice and guidance,” November 2020. 
+[14]  EUR-Lex Access to European Union Law, “Council Directive 2013/59/EURATOM,” 5 December 
+2013. [Online]. Available: https://eur-lex.europa.eu/eli/dir/2013/59/oj. [Accessed 27 February 
+2024]. 
+[15]  Rolls-Royce SMR Limited, SMR0004589 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,” 
+August 2025. 
+[16]  Rolls-Royce SMR Limited, SMR0000635 Issue 3, “Dose Management Policy,” December 2023. 
+[17]  Rolls-Royce SMR Limited, SMR0000512 Issue 1, “Radioactive Source Term Policy,” July 2022. 
+[18]  Rolls-Royce SMR Limited, SMR0000636 Issue 3, “Radiation Shielding Policy,” December 
+2023. 
+[19]  Rolls-Royce SMR Limited, SMR0001861 Issue 2, “Radiation Protection Design Guidelines for 
+the RR SMR,” April 2024. 
+[20] Rolls-Royce SMR Limited, SMR0004692 Issue 1, “Mechanical Radiation Protection - Design 
+Principles Guidelines,” July 2023. 
+[21]  Rolls-Royce SMR Limited, EDNS01000490009 Issue 1, “Radioactive Waste and 
+Decommissioning Policy Framework,” February 2017. 
+[22] Rolls-Royce SMR Limited, SMR0004599 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 21: Decommissioning and End of Life Aspects,” 
+August 2025. 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 41 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+[23] Rolls-Royce SMR Limited, C3.2.2-2, “Conduce Design Optioneering”. 
+[24] RR SMR TS-DD-02, “RR SMR Decision Record Template”. 
+[25] Rolls-Royce SMR Limited, C3.2.2-3, “Engineer safe, secure, safeguarded and environmentally 
+sound products”. 
+[26] Rolls-Royce SMR Limited, SMR0004487 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 24: ALARP Summary,” August 2025. 
+[27] Rolls-Royce SMR Limited, SMR0007303 Issue 1, “Radiation Protection ALARP Topic Report,” 
+January 2024. 
+[28] Rolls-Royce SMR LImited, SMR0010327 Issue 3, “Environment, Safety, Security and Safety 
+Case Version 3, Tier 1, Chapter 25: Minimising Radioactivity Generation,” August 2025. 
+[29] Rolls-Royce SMR Limited, SMR0014056 Issue 1, “Radiation Protection Minimisation of 
+Radioactivity Topic Report,” July 2025. 
+[30] BS ISO 26802:2010, Nuclear Facilities - Criteria for the design and the operational 
+containment and ventilation systems for nuclear reactors, August 2010.  
+[31]  Rolls-Royce SMR Limited, SMR0005883 Issue 2, “Rolls-Royce SMR Control Facilities 
+Description,” December 2023. 
+[32] Rolls-Royce SMR Limited, SMR0004502 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 11: Management of Radioactive Waste,” August 
+2025. 
+[33] Rolls-Royce SMR Limited, SMR0004486 Issue 4, “Environment, Safety, Security and Safety 
+Case Version 3, Tier 1, Chapter 29: Quantification of Radioactive Effluent Discharges and 
+Proposed Limits,” August 2025. 
+[34] Rolls-Royce SMR Limited, SMR0004490 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 30: Prospective Radiological Assessment,” August 
+2025. 
+[35] Rolls-Rolls SMR Limited, SMR0018019 Issue 1 , “R01-615 – [KPL] RD9 Optioneering Revisit 
+Decision Record,” April 2025. 
+[36] Rolls-Royce SMR Limited, SMR0009111 Issue 1, “RR SMR EMIT Strategy (Examination, 
+Maintenance, Inspection and Testing),” December 2023. 
+[37] Rolls-Royce SMR Limited, SMR0004571 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 19: Emergency Preparedness and Response,” 
+August 2025. 
+[38] Rolls-Royce SMR Limited, SMR0007298 Issue 1, “Reactor Island Architectural and Layout 
+Summary Report,” January 2024. 
+[39] Rolls-Royce SMR Limited, SMR0003939 Issue 4, “Environment, Safety, Secrity and Safeguards 
+Case Version 3, Tier 1, Chapter 7: Instrumentation and Control,” August 2025. 
+[40] Rolls-Royce SMR Limited, SMR0024144 Issue 1, “Radiation Physics and Shielding Methodology 
+Report,” July 2025. 
+[41]  Rolls-Royce SMR Limited, SMR0008778 Issue 1, “Radiation Shielding Topic Report,” January 
+2024. 
+[42] Rolls-Royce SMR Limited, SMR0003376 Issue 5, “SMR Reactor Island Radiation Shielding 
+Basis of Design,” January 2025. 
+[43] Sellafield Ltd, ES_0_1738_1 Issue 1, “Ventilation Systems for Radiological Facilities Design 
+Guide,” May 2015. 
+[44] Rolls-Royce SMR Limited, SMR0012774 Issue 1, Radiation and Contamination Zoning Maps, 
+August 2024.  
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 42 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+[45] Rolls-Royce SMR Limited, SMR0008779 Issue 1, “Worker and Public Dose Topic Report,” 
+January 2024. 
+[46] Rolls-Royce SMR Limited, SMR0005983 Issue 2, “Dose Uptake Assessment for Fuel Handling 
+Operations on Rolls Royce Small Modular Reactor,” January 2024. 
+[47] Rolls-Royce SMR Limited, SMR0005919 Issue 2, “Maintenance Dose Assessment,” July 2023. 
+[48] Rolls-Royce SMR Limited, SMR0009159 Issue 3, “Dose to Other Workers and the Public from 
+the Reactor Operation,” March 2025. 
+[49] Rolls-Royce SMR Limited, SMR0004247 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 13: Conduct of Operations,” August 2025. 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 43 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+12.8 Abbreviations 
+ACOP 
+Approved Code of Practice and guidance 
+ACP 
+Access Control Point 
+ALARP 
+As Low As Reasonably Practicable 
+ 
+ 
+BSL 
+Basic Safety Level 
+BSO 
+Basic Safety Objective 
+ 
+ 
+CAD 
+Computer Aided Design 
+CAE 
+Claims, Arguments, Evidence 
+CKoP 
+Civil Kit of Parts 
+CVCS 
+Chemistry and Volume Control System 
+ 
+ 
+DRP 
+Design Reference Point 
+ 
+ 
+E3S 
+Environment, Safety, Security and Safeguards 
+EMIT 
+Examination, Maintenance, Inspection and Testing 
+EPR16 
+Environmental Permitting (England and Wales) Regulations 2016 
+Euratom 
+European Atomic Energy Community 
+ 
+ 
+HAZID 
+Hazard Identification 
+HAZOP 
+Hazard and Operability 
+HEPA 
+High Efficiency Particulate Air 
+HPV 
+Heavy Pressure Vessel 
+HVAC 
+Heating, Ventilation, and Air Conditioning 
+ 
+ 
+IAEA 
+International Atomic Energy Agency 
+ICRP 
+International Commission on Radiological Protection 
+ILW 
+Intermediate-Level Waste 
+IRR17 
+Ionising Radiations Regulations 2017 
+IXC 
+Ion Exchange Column 
+ 
+ 
+LC 
+Licence Condition 
+LLW 
+Low Level Waste 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 44 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+LOCA 
+Loss of Coolant Accident 
+ 
+ 
+MCR 
+Main Control Room 
+MEP 
+Mechanical, Electrical and Plumbing 
+MKoP 
+Modular Kit of Parts 
+ 
+ 
+NIA 
+Nuclear Installations Act 1965 
+NRC 
+Nuclear Regulatory Commission 
+ 
+ 
+ONR 
+Office for Nuclear Regulation 
+OPEX 
+Operating Experience 
+OSC 
+Operational Support Centre 
+ 
+ 
+PERMS 
+Process and Emissions Radiation Monitoring System 
+PPE 
+Personal Protective Equipment 
+PWR 
+Pressurised Water Reactor 
+ 
+ 
+RCS 
+Reactor Coolant System 
+RD 
+Reference Design 
+REPPIR 
+Radiation (Emergency Preparedness and Public Information) 
+Regulations 2019 
+RGP 
+Relevant Good Practice 
+RPCC 
+Radiation Protection Control Centre 
+RPE 
+Respiratory Protective Equipment 
+RPV 
+Reactor Pressure Vessel 
+RR SMR 
+Rolls-Royce Small Modular Reactor 
+ 
+ 
+SAP 
+Safety Assessment Principle 
+SCR 
+Supplementary Control Room 
+SFAIRP 
+So Far As Is Reasonably Practicable 
+SSC 
+Structure, System and Component 
+ 
+ 
+TLA 
+Through-Life Activity  
+TSC 
+Technical Support Centre 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004139 Revision 4 
+Page 45 of 45 
+Retention Category A 
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+UK 
+United Kingdom 
+US 
+United States 
+ 
+ 

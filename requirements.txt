@@ -1,0 +1,6 @@
+chromadb
+ollama
+pandas
+matplotlib
+jupyter
+pymupdf

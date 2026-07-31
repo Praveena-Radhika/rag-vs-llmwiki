@@ -1,0 +1,853 @@
+ 
+TS-DD-01 Issue 4 
+[Document No] Issue 1 
+Page 1 of 20 
+ 
+©2025 Rolls-Royce SMR Ltd 
+The information in this document is proprietary and confidential to Rolls-Royce SMR and is available to authorised 
+recipients only – copying and onward distribution is prohibited other than for the purpose for which it was made 
+available 
+. 
+ 
+Export Control Classification: Not Listed 
+Security Classification: Private - Commercially Sensitive 
+ 
+TS-DD-01 Issue 2 
+Page 1 of 20 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+ 
+ 
+ 
+ 
+ 
+©2025 Rolls-Royce SMR Ltd, all rights reserved – copying or distribution without permission is not permitted 
+Environment, Safety, Security 
+and Safeguards Case Version 
+3, Tier 1, 
+Chapter 13: Conduct of 
+Operations 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 2 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Record of Change 
+ 
+ 
+Date 
+Revision 
+Number 
+Status 
+Reason for Change 
+March 
+2023 
+1 
+Issue 
+First issue of E3S Case 
+February 
+2024 
+2 
+Issue 
+Incorporates revised approaches defined at Reference 
+Design 7, aligned to Design Reference Point 1, including 
+the inclusion of: 
+• 
+Concept of Operations [1] 
+• 
+Human Factors Engineering Summary [2] 
+This report also reflects updates to: 
+• 
+Power Station Operating Philosophy [3]  
+Reactor Island Operating Philosophy [4] 
+May 
+2024 
+3 
+Issue 
+Updated to correct revision history status at Issue 2. 
+Chapter changes include: 
+• 
+Additional information on operational safety 
+procedures (section 13.3) 
+• 
+Additional detail within conclusion section for 
+how arguments and evidence presented meet the 
+generic E3S objective 
+Minor template/editorial updates for overall E3S Case 
+consistency.  
+August 
+2025 
+4 
+Issue 
+Updated for Version 3 of the E3S Case. 
+Incorporates revisions of site, plant and environmental 
+information alongside revised approaches defined at 
+Design Reference Point 4, including the inclusion of: 
+Concept of Operations. 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 3 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Executive Summary 
+Chapter 13 of the generic Environment, Safety, Security, and Safeguards (E3S) Case presents the 
+arrangements that are being developed, to ensure the Rolls-Royce Small Modular Reactor (RR 
+SMR) can be operated in line with the Operational Limits and Conditions (OLCs) to be developed 
+in E3S Case Chapter 16: Operational Limits and Conditions [5]. Version 3 of the generic E3S Case 
+is developed in support of Design Reference Point 4 (DRP4). 
+The chapter outlines the arguments and evidence to underpin the top-level claim that the design 
+facilitates development of operational arrangements in accordance with the E3S Case and 
+associated defined limits and conditions. At DRP4, this chapter summarises the operating 
+philosophies and task analyses that have been developed for the design, which will inform the 
+development of operating procedures by a future dutyholder/licensee/permit holder. Many 
+aspects of Chapter 13 relate to arrangements that, by their nature, are still to developed. These 
+include demonstration of a suitable operating organization, and the development of operational 
+safety and training programmes. These are captured in commitments placed upon the future 
+dutyholder/licensee/permit holder. 
+The focus of further development of evidence for the generic E3S Case includes the refinement 
+of operating philosophies and task analyses that will be used to develop future operational 
+arrangements. 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 4 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Contents 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page No 
+13.0 Introduction to Chapter 
+5 
+13.0.1 
+Introduction 
+5 
+13.0.2 
+Scope and Maturity 
+5 
+13.0.3 
+Claims, Arguments and Evidence Route Map 
+5 
+13.0.4 
+Applicable Regulations, Codes and Standards 
+6 
+13.1 
+Organisational Structure of the Operating Organisation 
+8 
+13.2 
+Training 
+9 
+13.3 Implementation of the operational safety programme 
+10 
+13.4 Plant Procedures and Guidelines 
+11 
+13.4.1 
+Introduction 
+11 
+13.4.2 
+Procedures 
+11 
+13.4.3 
+Operating Philosophies and Modes 
+12 
+13.4.4 
+Operational Limits and Conditions 
+13 
+13.4.5 
+Procedures and guidelines for operating the plant during accidents 
+14 
+13.5 Nuclear Safety and Nuclear Security Interfaces 
+15 
+13.5.1 
+Integrated E3S Case 
+15 
+13.6 Conclusions 
+16 
+13.6.1 
+Conclusions and Forward Look 
+16 
+13.6.2 
+Assumptions and Commitments on Future Dutyholder / Licensee / Permit Holder 16 
+13.7 
+References 
+17 
+13.8 Abbreviations 
+19 
+ 
+ 
+Tables 
+ 
+Table 13.2-1: Assumptions and Commitments on Future Dutyholder/Licensee/Permit Holder 
+16 
+ 
+ 
+ 
+Figures 
+ 
+Figure 13.4-1: Relationship between Operational Philosophy Documents 
+12 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 5 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.0 Introduction to Chapter 
+13.0.1 Introduction  
+Chapter 13 of the Rolls-Royce Small Modular Reactor (RR SMR) generic Environment, Safety, Security 
+and Safeguards (E3S) Case presents the overarching summary of the operational aspects of the RR 
+SMR that provide the framework for the RR SMR to achieve its E3S objectives.  
+13.0.2 Scope and Maturity 
+The scope of this chapter is to describe how design and operational documentation developed for 
+RR SMR will facilitate a future dutyholder/licensee/permit holder to fulfil its prime responsibility to 
+implement E3S in operation. This includes organisational arrangements, competencies and training 
+programmes (in line with the Human Factors principles presented in E3S Case, Tier 1, Chapter 18: 
+Human Factors Engineering [6]), operational safety programmes, and operating procedures and 
+guidelines.  
+This chapter broadly follows the format set out in International Atomic Energy Agency (IAEA) Specific 
+Safety Guide, (SSG) SSG-61, Format and Content of the Safety Analysis Report for Nuclear Power 
+Plants [7]. It should be noted that the organisational structure of operating organisation, training 
+and actual implementation of the operational safety programme will be the responsibility of the 
+future operating dutyholder/licensee/permit holder. This is captured in commitment C13.1. 
+The design and operation of site factories, siting aspects and land quality management are not set 
+by the generic design and are all out of scope of the generic E3S Case.  
+Version 3 of the generic E3S Case is based on Design Reference Point 4 (DRP4). At DRP4, the 
+conduct of operations is being established. This revision presents a summary of the operational 
+philosophies and Task Analyses (TA) being developed for the RR SMR design. These operating 
+philosophies and TA will be further developed to inform the RR SMR operating procedures during 
+detailed design. Many operational aspects within the scope of this chapter will need to be developed 
+by the future operating organisation in accordance with Licence Condition (LC) [8] compliance 
+arrangements, or equivalent international arrangements. 
+The operating procedures for RR SMR will need to reflect the operational limits and conditions 
+(OLCs) derived in the E3S analysis and design. OLCs will be presented in E3S Case, Tier 1, Chapter 
+16: Operational Limits and Conditions [5], and are not within the scope of this chapter. 
+13.0.3 Claims, Arguments and Evidence Route Map 
+The E3S Case employs a Claims, Arguments, Evidence (CAE) framework to provide a structured 
+demonstration that the RR SMR achieves the E3S fundamental objective ‘to protect people and the 
+environment from harm’ through compliance with the E3S design principles, as described in E3S 
+Case Tier 1, Chapter 1: Introduction [9]. The CAE framework is presented in the E3S Case Route Map 
+[10]. 
+The claims decomposition for Chapter 13 is developed from the Chapter 3 claim that ‘The design 
+facilitates development of operational arrangements in accordance with the E3S Case and 
+associated defined limits and conditions’’. The claims and sub-claims for Chapter 13 are decomposed 
+below. 
+This chapter provides a proportionate summary of the arguments and evidence from lower tier 
+information to underpin these claims. It draws upon information in Tier 2 and Tier 3 documentation 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 6 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+as presented in the E3S Case Route Map, including (but not limited to) operating philosophies and 
+the concept of operations. 
+[Claim 13] The RR SMR design facilitates development of operational arrangements in accordance 
+with the E3S Case and associated defined limits and conditions. 
+[Claim 13.1] The RR SMR is designed in accordance with the RR SMR Operating philosophies. 
+Arguments and evidence to underpin this claim are presented in the plant procedures and 
+guidelines section 13.4, which provides a high-level description of how the RR SMR will be operated 
+through normal and faulted modes of operation. 
+[Claim 13.2] The RR SMR design facilitates the implementation of an operational safety programme 
+by a future dutyholder/licensee/permit holder.  
+This claim is underpinned in the implementation of the operational safety programme section 13.3  
+which provides details of how RR SMR are developing processes that will aid the future operator 
+implement an operational safety programme. 
+[Claim 13.3] The RR SMR design facilitates the development of a staffing concept by a future 
+dutyholder/licensee/permit holder. 
+Arguments and evidence to underpin this claim are presented in the organisational structure of the 
+operating organisation section 13.1, which details how TA and allocation of function will determine 
+the minimum number of staff required for the RR SMR. 
+[Claim 13.4] The RR SMR design facilitates the development of a training design by a future 
+dutyholder/licensee/permit holder. 
+This is underpinned by the training section 13.2, which details how consideration of tasks required 
+of plant staff, will be analysed through task and job competency analysis. Outputs of TA and Training 
+Needs Analysis will be used to feed the Systematic Approach to Training (SAT) which in turn will help 
+the future operator develop specific training for plant staff.  
+Aspects of the CAE for Chapter 13 are also covered across other E3S Case chapters including E3S 
+Case, Tier 1, Chapter 18: Human Factors Engineering [6], which includes further details of the 
+Concept of Operations and Chapter 16: Operational Limits and Conditions [5], which explains the 
+process for the development of OLCs that will be required to ensure safe operation of RR SMR. 
+The arguments and evidence presented at Version 3 is suitable and proportionate to underpin the 
+claims at the generic design stage to facilitate development of future operational arrangements. 
+Only minor refinement of the evidence is anticipated for Version 4 of the generic E3S Case, 
+described further in the conclusions of the chapter. 
+13.0.4 Applicable Regulations, Codes and Standards 
+In Great Britain, the RR SMR will be licensed under the Nuclear Site Licence as described in the 
+Nuclear Installations Act 1965 [11]. The Office for Nuclear Regulation (ONR) LC handbook [8] states 
+the 36 different licensing conditions considered in relation to the granting of a licence, many of 
+which are related to operational aspects covered within the scope of this chapter. 
+Various other overarching legislation applies including the Health and Safety at Work etc. Act 1974, 
+Environmental Permitting Regulations 2016 (EPR2016), Nuclear Industries Security Regulations 2003 
+(NISR 2003) and the Ionising Radiations Regulations 2017 (IRR 2017).  
+The IAEA establishes safety standards, which are issued in the IAEA Safety Standards Series. This 
+series covers nuclear safety, radiation safety, transport safety and waste safety. SSR-2/2, (Rev.1) 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 7 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+Safety of Nuclear Power Plants: Commissioning and Operations [12] specifically details Safety 
+Requirements for Nuclear Power Plants. 
+Further safety guidance is given in IAEA SSGs that are applicable to the conduct of operations 
+include, but are not limited to: 
+• 
+SSG-48: Ageing Management and Development of a Programme for Long Term Operation 
+of Nuclear Power Plants, [13]. 
+• 
+SSG-72: The Operating Organization for Nuclear Power Plants, [14]. 
+• 
+SSG-73: Core Management and Fuel Handling for Nuclear Power Plants, [15]. 
+• 
+SSG-75: Recruitment, Qualification and Training of Personnel for Nuclear Power Plants, [16]. 
+Relevant Good Practice (RGP) and Operational Experience (OPEX) is being incorporated into RR 
+SMR, drawing upon this, training will be developed to be cognisant of United States (US) Nuclear 
+Regulatory Commission (NRC) Regulatory Guide (RG) 1.8 (Qualification and Training of Personnel for 
+Nuclear Power Plants) [17] and American National Standards Institute (ANSI) American National 
+Standard (ANS) 3.1, Selection, Qualification and Training of Personnel for Nuclear Power Plants [18].  
+ 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 8 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.1 Organisational Structure of the Operating Organisation 
+The organisational structure shall demonstrate that all the management and technical functions for 
+the safe operation of the nuclear power plant, such as policy making functions, operating functions, 
+supporting functions and review functions, are adequately addressed. Guidance is given in IAEA 
+Safety Standards Series SSG-72 [14]. 
+To inform the RR SMR design, a staffing concept has been developed using available operational 
+experience.  The staffing concept is based on OPEX from other modern Pressurised Water Reactors 
+(PWRs). In addition, ANSI3.1 [18] has been used to inform the staffing concept development. 
+1. The primary purpose of this, staffing concept, is to provide an initial view of the number of 
+personnel required on-site, which need to be accommodated within the design.  It also 
+provides a basis for assumptions on the staff available to support activities. 
+2. Similar to RR SMR, modern PWRs include engineered features which relieve the burden on 
+the operator compared to previous large scale nuclear, particularly with respect to passive 
+safety measures.  Consideration of any further staffing reductions is therefore based on 
+increasing the use of remote and automated technologies, for example for normal operational 
+activities.  Examples include remote sampling and system monitoring. 
+3. The staffing concept is appropriate for the operational phase of the lifecycle, whilst the RR 
+SMR is at, or planned to be at, power.  This includes the management of normal operational 
+conditions, emergencies and severe accidents.  Additional staff would be required to support 
+an outage.  Staffing concepts for commissioning and decommissioning will be developed 
+once further details of the systems and schedules for each phase are available.  
+E3S Case, Tier 1, Chapter 18: Human Factors Engineering [6] describes the Task Analysis and 
+Allocation of Function (AoF) that is being used to further develop the staffing concept through 
+identification of the tasks which personnel are required to complete. TA will define the minimum 
+number of staff required to safely operate and maintain the plant.  
+RR SMR will be able to accommodate the number of staff required and accommodate any reasonable 
+adjustments that operators may need in the control room, control centres and other working 
+environments. 
+Ultimately the organisational structure of the operating organisation will be decided by the future 
+dutyholder/licensee/permit holder. E3S Case, Tier 1, Chapter 18: Human Factors Engineering [6] 
+contains a commitment on future dutyholder/licensee/permit: “The future dutyholder will develop a 
+nuclear baseline from the RR SMR staffing concept which supports the claims within the E3S Case”. 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 9 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.2 Training 
+Detailed arrangements for training staff so they can safely undertake the identified activities are the 
+responsibility of the operator/licensee. However, early consideration of tasks required of plant staff, 
+are analysed through Task Analyses [6]. The structure of the E3S Case and the design methodology 
+used for RR SMR facilitate the Task Analysis and development of this training.  
+Outputs of task analyses are used to feed the systematic approach to training to develop specific 
+training for plant staff.  
+Training as part of the production of a robust staffing model is beneficial, and key to the provision 
+of a design solution that is attractive to operators/licensees. Further recommendations are provided 
+in IAEA Safety Standards Series No. SSG 75 [16] and The Objectives and Criteria for Accreditation of 
+Training in the Nuclear Power Industry [19]. 
+E3S Case, Tier 1, Chapter 18: Human Factor Engineering [6] describes how future phases of the 
+design programme will include a Training Needs Analysis (TNA), which is a structured process to 
+identify training requirements and training options for a design solution.  The output of the TNA is 
+a set of training recommendations for consideration in training design, which includes selection and 
+development of the most appropriate training medium to deliver the training recommendation. 
+As the RR SMR is a largely conventional PWR, the majority of the knowledge, skills and attitudes 
+required to operate and maintain the RR SMR will be comparable to existing PWRs. This provides 
+confidence that the RR SMR will be no more challenging to operate than existing PWRs, and should 
+be less demanding on the operators due to the automation of functions requiring a rapid response.  
+The RR SMR is designed to accommodate all required training and includes sufficient space for 
+classrooms and simulators. 
+Chapter 18 contains a commitment on the future dutyholder/licensee/permit holder: "The future 
+dutyholder will deliver a training programme which provides the operators with the knowledge, skills 
+and attitudes required to support the claims within the E3S Case”.   
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 10 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.3 Implementation of the Operational Safety Programme 
+Operational safety programmes are specific programmes performed to ensure that the plant has 
+adequate and relevant procedures in place for safe operation.  
+An operational safety programme shall include details of how all aspects of operation are conducted 
+and may include the following information: 
+• 
+Examination, Maintenance, Inspection and Testing (EMIT). 
+• 
+Core management and fuel handling. 
+• 
+Ageing management and long-term operation. 
+• 
+Control of modifications. 
+• 
+Programme for the feedback of operating experience. 
+• 
+Documents and records. 
+• 
+Outages. 
+• 
+Environmental qualification programme. 
+• 
+Fire protection programme. 
+• 
+Monitoring and sampling programme. 
+• 
+Radiation protection programme. 
+• 
+Reactor operator training programme. 
+• 
+Non-licenced plant staff training programme. 
+• 
+Emergency preparedness and planning. 
+• 
+Process control programme. 
+• 
+Security. 
+• 
+Management of safety and quality assurance. 
+• 
+Initial test programme. 
+These operational safety programmes are being developed based on the E3S Case. For example, 
+programmes for EMIT are being developed based on Through-Life Activities (TLA) defined for 
+Structures, Systems and Components (SSC) within the RR SMR requirements database, which cover 
+safety derived tasks such as In-Service Inspection (ISI), reliability derived tasks (reliability centred 
+maintenance /preventative maintenance), and industry best practice and OPEX.  
+The RR SMR includes areas (such as a work execution centre) to conduct activities for the control 
+of work, enabling safe isolation of SSC for maintenance. Further details about the control of work is 
+contained in E3S Case Chapter 22: Conventional and Fire Safety [20]. 
+The implementation of operational safety programmes is the responsibility of the future 
+dutyholder/licensee/permitholder. 
+This 
+is 
+captured 
+as 
+a 
+commitment 
+on 
+the 
+future 
+dutyholder/licensee/permit holder: 
+Commitment on Future Dutyholder/Licensee/Permit Holder C13.1: The future dutyholder/ 
+licensee/permit holder shall develop an operational safety programme based on the E3S Case and 
+operating philosophies. 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 11 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.4 Plant Procedures and Guidelines 
+13.4.1 Introduction 
+The RR SMR is aiming to reduce the need for operators to manually intervene in power station 
+operations, for any lifecycle phase, operating mode, or plant state. The RR SMR concept includes a 
+number of passive systems to limit the claims placed on the operator, and the interface includes 
+features to support the operator in activities assigned to them. Concept of Operations [21] provides 
+an overview of the role of the operator within the context of RR SMR. 
+13.4.2  Procedures 
+RR SMR will use administrative controls (procedures) to operate safely within its envelope. 
+Administrative controls will comprise of: Technical Specification Bases and Technical Specifications 
+(Tech Specs). System, general plant, abnormal operating, emergency operating, alarm procedures 
+along with Severe Accident Management Guidelines (SAMGs) and (Symptom Based Emergency 
+Response Guidelines (SBERGs) will be designed for normal, faulted and accident conditions. Chapter 
+15 of the E3S Case [21] presents further details on the establishment of SAMGs. SBERGs, once 
+developed, will be presented in a future issue of E3S Case Chapter 19: Emergency Preparedness and 
+Response. 
+Technical Specification Bases will link directly to the E3S Case and in turn drive the design of the 
+Tech Specs. Maintenance and other procedures (such as chemistry and radiation protection 
+controls) link to the Tech Specs to ensure the plant is always operated within the boundaries of E3S 
+Case. It is expected that procedures for RR SMR will be developed in conjunction with the future 
+dutyholder/licensee/permit holder. 
+Operational procedures are being developed for RR SMR. E3S Case, Tier 1, Chapter 18: Human 
+Factors [6] acknowledges that whilst the detailed procedures are not available at DRP4, the type of 
+procedures used (i.e., event or symptom based) will influence the human machine interface (HMI). 
+Therefore, the HMI development considers the types of procedures likely to be used for RR SMR.  
+Through the subsequent design phases, the operating rules for RR SMR will be identified from the 
+E3S case and collated for the future licensee. Chapter 18 contains a commitment on the Future 
+Dutyholder/Licensee/Permit Holder: “The future dutyholder/licensee/permit holder will provide all 
+operational staff (across all disciplines) with procedures which provide them with the required 
+information to complete their activities in line with the requirements of the E3S Case”. 
+Some of the administrative procedures will, ultimately be developed by the future 
+dutyholder/licensee/permit holder based on the E3S Case and operating philosophies. This is 
+captured as a commitment on the future dutyholder/ licensee/permit holder:  
+Commitment on Future Dutyholder/Licensee/Permit Holder C13.2: The future dutyholder/ 
+licensee/permit holder shall develop administrative procedures based on the E3S Case and 
+operating philosophies. 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 12 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.4.3 Operating Philosophies and Modes 
+Operating Philosophies 
+At DRP4, operating philosophies have been developed, based on OPEX, to communicate the key 
+principles related to operation of the RR SMR, and the proposals for operation to align with the 
+requirements of the E3S Case. 
+A hierarchy of operation philosophies is being developed as illustrated in Figure 13.4-1. 
+ 
+Figure 13.4-1: Relationship between Operational Philosophy Documents 
+The following operating philosophies have been issued at DRP4: 
+• 
+Power Station Operating Philosophy [3]. 
+• 
+Reactor Island Operating Philosophy [4]. 
+The power station operating philosophy provides a high-level description of how the RR SMR will 
+be operated through normal and faulted modes of operation. The general operating principles are 
+outlined, including the power station lifecycle and outage period, operating environment conditions, 
+control, fleet approach, potential staffing numbers and their location. 
+The supporting ‘island’ level philosophies provide detailed information on how the plant and 
+operator maintain control of key functions across the six defined operating modes, including: the 
+operating principles, required actions, means for transitioning between the operating modes, and 
+relevant safety systems for each mode. 
+Below the ‘island’ level philosophies, the System Design Descriptions (SDDs) or Safety Measure 
+Design Descriptions (SMDDs) contain a detailed operating philosophy for the specific system as 
+known at the time of issue.   
+The detail provided within these operating philosophies, SDDs and SMDDs is not reproduced within 
+this chapter. The approach for dissemination of philosophies and design descriptions into operating 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 13 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+procedures, in line with OLCs, is being formalised and is reported in E3S Case, Tier 1, Chapter 16: 
+Operational Limits and Conditions [5]. 
+Operating Modes 
+Fundamentally, the RR SMR will operate in two distinct modes; Power Operations, and Shutdown 
+Operations to permit Refuelling and maintenance periods. These can be divided into six modes of 
+operation, which are similar to the modes of operation for existing Pressurised Water Reactors 
+(PWRs). The Concept of Operations [21] details the means by which the plant and operator maintain 
+control of key functions across a number of defined operating modes, In addition to operating mode 
+specific actions, general operational philosophies and actions are explained, as well as the means of 
+transitioning between them. Operating modes are:  
+1. Power Operations. 
+2. Low Power. 
+3. Hot Standby. 
+4. Hot Shutdown: 
+a. Steaming. 
+b. Non-Steaming. 
+5. Cold Shutdown: 
+a. Cold Shutdown Pressurised. 
+b. Cold Shutdown Depressurised. 
+6. Refuelling 
+a. Refuelling with reduced water level above fuel. 
+b. Refuelling with water level above nominal. 
+13.4.4 Operational Limits and Conditions 
+The RR SMR is designed and substantiated to operate, at all times, in accordance with the E3S Case 
+and associated defined limits and conditions. At DRP4, a full set of OLCs is not yet defined. A detailed 
+list of the OLCs will be developed for the design to provide the operators with boundaries of 
+operation (that is, the safe operating envelope), which will be presented in Technical Specifications, 
+operating documents, and procedures. The OLCs will be informed by the safety analysis and this 
+process is described in E3S Case, Tier 1, Chapter 16: Operational Limits and Conditions [5]. 
+RR SMR will be operated within an envelope to keep it safe in all modes of operation, RR SMR will 
+incorporate trips and interlocks (engineered controls) to operate safely within its envelope. Further 
+details of engineered controls are described within the engineering systems chapters of the E3S 
+Case (Chapters 4-11), the Safety Analysis that provides evidence that the RR SMR can be operated 
+inside a safe envelope is presented in E3S Case Chapter 15: Safety Analysis [22]. 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 14 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.4.5 Procedures and guidelines for operating the plant during 
+accidents 
+The Reactor Island Operating Philosophy [4], provides preliminary information related to 
+containment management and post-accident arrangements. SAMGs will be developed for the site 
+specific E3S Case as discussed in the Severe Accident Management Strategy [23]. 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 15 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.5 Nuclear Safety and Nuclear Security Interfaces 
+13.5.1 Integrated E3S Case 
+Rolls-Royce SMR Limited has developed integrated E3S principles where environment, safety 
+security and safeguards are approached in a top-down holistic design manner. Specific input from 
+each of the E3S disciplines aims to reduce the risk of harm to people and the environment. Hence 
+some protective measures that adequately address the requirements of the environment or nuclear 
+safety also satisfy the requirements for nuclear security and safeguards. 
+Early integration between human factors engineering and E3S has been undertaken and is ongoing 
+as an integral part of the iterative design process [24]. 
+To reduce E3S claims on the operator, a key design principle of the RR SMR is for systems to be 
+passive and automated. E3S Case, Tier 1, Chapter 18: Human Factors [6] provides a summary of the 
+Allocation of Function analysis completed to date. The chapter also provides a discussion of the 
+Human Based Safety Claims currently claimed within the Fault Schedule and Probabilistic Safety 
+Assessment.   
+Similarly, there is an expectation that the RR SMR will apply Best Available Techniques (BAT), be 
+both secure by design and incorporate safeguards by design. Therefore, limiting the need for active 
+environmental, security and safeguards systems and associated environment, security and 
+safeguards-based claims on the operator. Human Based Security Claims are currently being 
+identified and substantiated, further details will be presented in Version 4 of the E3S Case.   
+Details of the safety and operational aspects for security and interfaces with other E3S disciplines 
+are presented in a future issue of the E3S Case, Tier 1, Chapter 32: Generic Security Report [25]. 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 16 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.6 Conclusions 
+13.6.1 Conclusions and Forward Look 
+The chapter outlines the arguments and evidence to underpin the top-level claim that the design 
+facilitates development of operational arrangements in accordance with the E3S Case and 
+associated defined limits and conditions. At DRP4, this Chapter summarises the operating 
+philosophies and task analyses that have been developed and are proportionate for the design, 
+which will inform the development of operating procedures by a future dutyholder/licensee/permit 
+holder. Many aspects of Chapter 13 relate to arrangements that, by their nature, are still to developed 
+and will be site specific. These include demonstration of a suitable operating organisation, and the 
+development of operational safety and training programmes. These are captured in commitments 
+placed upon the future dutyholder/licensee/permit holder. 
+The focus of further development of evidence for the generic E3S Case includes the refinement of 
+operating philosophies and task analyses that will be used to develop future operational 
+arrangements. 
+ 
+13.6.2 Assumptions and Commitments on Future Dutyholder / 
+Licensee / Permit Holder 
+Table 13.2-1: Assumptions and Commitments on Future Dutyholder/Licensee/Permit 
+Holder 
+Assumption/Commitment  ID 
+Description  
+Commitment 
+C13.1 
+The future dutyholder/licensee/permit holder shall 
+develop an operational safety programme based on the 
+E3S Case and operating philosophies. 
+Commitment 
+C13.2 
+The future dutyholder/licensee/permit holder shall 
+develop administrative procedures based on the E3S Case 
+and operating philosophies. 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 17 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.7 References 
+ 
+[1]  Rolls-Royce SMR Limited, SMR0005048 Issue 2, “Concept of Operations,” June 2024. 
+[2]  Rolls-Royce SMR Limited, SMR0009395 Issue 1, “Human Factors Engineering Summary,” 
+January 2024. 
+[3]  Rolls-Royce SMR Limited, SMR0005213 Issue 1, “Power Station Operating Philosophy,” July 
+2023. 
+[4]  Rolls-Royce SMR Limited, SMR0006900 Issue 1, “Reactor Island operating Philosophy,” July 
+2023. 
+[5]  Rolls-Royce SMR Limited, SMR0004555 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 16: Operational Limits and Conditions,” August 
+2025. 
+[6]  Rolls-Royce SMR Limited, SMR0004520 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 18: Human Factors Engineering,” August 2025. 
+[7]  International Atomic Energy Agency SSG-61, “Format and Content of the Safety Analysis 
+Report for Nuclear Power Plants,” 2021. 
+[8]  Office for Nuclear Regulation, “Licence Conditions Handbook,” February 2017. 
+[9]  Rolls-Royce SMR Limited, SMR0004294 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 1: Introduction,” August 2025. 
+[10]  Rolls-Royce SMR Limited, SMR0002155 Issue 4, “E3S Case Route Map,” August 2025. 
+[11]  UK government, “Nuclear Installations Act,” 1965. 
+[12]  International Atomic Energy Agency, SSR -2/2 (Rev 1), “Safety of Nuclear Power Plants: 
+Commissioning and Operations,” February 2016. 
+[13]  International Atomic Energy Agency SSG-48, “Ageing Management and Development of a 
+Programme for Long Term Operation of Nuclear Power Plants,” November 2018. 
+[14]  International Atomic Energy Agency SSG-72, “The Operating Organization for Nuclear Power 
+Plants,” September 2022. 
+[15]  International Atomic Energy Agency SSG-73, “Core Mangement and Fuel Handling for 
+Nuclear Power Plants,” September 2022. 
+[16]  International Atomic Energy Agency SSG-75, “Recruitment, Qualification and Training of 
+Personnel for Nuclear Power Plants,” October 2022. 
+[17]  US NRC Regulatory Guide 1.8 Revision 2, “Qualification and Training of Peronnel for Nuclear 
+Power Plants,” April 1987. 
+[18]  American Nuclear Society, ASNI/ANS-3.1, “Selection, Qualification, and Training of Personnel 
+for Nuclear Power Plants,” November 2014. 
+[19]  Nuclear Academy for Nuclear Training, “The Objectives and Criteria for Accreditation of 
+Training in the Nuclear Power Industry,” September 2023. 
+[20] Rolls-Royce SMR Limited, SMR0004367 Issue 4, “Environment, Safety, Security and 
+Safeguards Case, Version 3, Tier 1, Chapter 22: Conventional and Fire Safety,” August 2025. 
+[21]  Rolls-Royce SMR Limited, SMR0005048, “Concept of Operations,” July 2024. 
+[22] Rolls-Royce SMR Limited, SMR0004292, “Environmental, Safety, Security and Safeguards 
+Case, Version 3, Tier 1, Chapter 1: Introduction,” August 2025. 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 18 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+[23] Rolls-Royce SMR Limited, SMR0005258 Issue 2, “Severe Accident Mnagement Strategy,” April 
+2025. 
+[24] Rolls-Royce SMR Limited, SMR0000219, “Human Factors Integration Plan,” May 2024. 
+[25] Rolls-Royce SMR Limited, SMR0004682 Issue 4, “Environment, Safety, Security and 
+Safeguards Case Version 3, Tier 1, Chapter 32: Generic Security Report,” August 2025. 
+ 
+ 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 19 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+13.8 Abbreviations 
+ALARP 
+As Low As Reasonably Practicable 
+ANS 
+American National Standard 
+ANSI 
+American National Standards Institute 
+ 
+ 
+BAT 
+Best Available Techniques 
+ 
+ 
+CAE 
+Claims, Arguments, Evidence 
+ 
+ 
+DRP 
+Design Reference Point 
+ 
+ 
+E3S 
+Environment, Safety, Security and Safeguards 
+EMIT 
+Examination, Maintenance, Inspection and Testing  
+ 
+ 
+HF 
+Human Factors 
+ 
+ 
+IAEA 
+International Atomic Energy Agency 
+IRR17 
+Ionising Radiation Regulations 2017 
+ISI 
+In-Service Inspection 
+ 
+ 
+LC 
+Licence Condition 
+ 
+ 
+NRC 
+Nuclear Regulatory Commission 
+ 
+ 
+OLCs 
+Operating Limits and Conditions 
+ONR 
+Office for Nuclear Regulation 
+OPEX 
+Operational Experience  
+ 
+ 
+RG 
+Regulatory Guide 
+RGP 
+Relevant Good Practice 
+RR SMR 
+Rolls-Royce Small Modular Reactor (the design) 
+ 
+ 
+SAT 
+Systematic Approach to Training 
+SDD 
+System Design Description 
+
+TS-REG-15 Issue 2 
+SMR0004247 Revision 4 
+Page 20 of 20 
+Retention Category A  
+ 
+ 
+Public – Not Listed – Not Subject to Export Controls 
+SMDD 
+Safety Measure Design Description  
+SSC 
+Structure, System and Components 
+SSG 
+Specific Safety Guide 
+ 
+ 
+TLA 
+Through-Life Activity 
+ 
+ 
+US 
+United States 
+ 
+ 
+ 
